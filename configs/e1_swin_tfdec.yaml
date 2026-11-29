@@ -1,0 +1,8 @@
+inherit: base.yaml
+name: e1_swin_tfdec
+model:
+  type: im2latex
+  encoder:
+    name: swin_tiny_patch4_window7_224
+    pretrained: true
+    img_size: 224

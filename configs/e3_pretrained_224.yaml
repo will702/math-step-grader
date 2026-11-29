@@ -1,0 +1,11 @@
+# E3: pretrained weights x 224px input (convnext_tiny + transformer decoder)
+inherit: base.yaml
+name: e3_pretrained_224
+model:
+  type: im2latex
+  encoder:
+    name: convnext_tiny
+    pretrained: true
+    img_size: 224
+training:
+  batch_size: 32

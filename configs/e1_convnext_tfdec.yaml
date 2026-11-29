@@ -1,0 +1,8 @@
+inherit: base.yaml
+name: e1_convnext_tfdec
+model:
+  type: im2latex
+  encoder:
+    name: convnext_tiny
+    pretrained: true
+    img_size: 224

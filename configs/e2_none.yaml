@@ -1,0 +1,5 @@
+# E2: preprocessing/augmentation ablation on the (default) convnext + transformer decoder
+inherit: base.yaml
+name: e2_none
+preprocess: {adaptive_threshold: false, deskew: false}
+augment: {elastic: false, lighting: false, blur: false, jpeg: false, perspective: false, rotate: false}

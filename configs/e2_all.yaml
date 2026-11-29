@@ -1,0 +1,4 @@
+inherit: base.yaml
+name: e2_all
+preprocess: {adaptive_threshold: true, deskew: true}
+augment: {elastic: true, lighting: true, blur: true, jpeg: true, perspective: true, rotate: true}

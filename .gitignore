@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+/data/
+/checkpoints/
+/runs/
+/outputs/
+node_modules/
+.next/
+.env*
+.playwright-mcp/

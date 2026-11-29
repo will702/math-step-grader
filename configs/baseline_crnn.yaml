@@ -1,0 +1,7 @@
+inherit: base.yaml
+name: baseline_crnn
+model:
+  type: crnn_ctc
+training:
+  label_smoothing: 0.0
+  batch_size: 32

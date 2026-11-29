@@ -1,0 +1,4 @@
+inherit: base.yaml
+name: e2_elastic_light
+preprocess: {adaptive_threshold: false, deskew: false}
+augment: {elastic: true, lighting: true, blur: false, jpeg: false, perspective: false, rotate: false}

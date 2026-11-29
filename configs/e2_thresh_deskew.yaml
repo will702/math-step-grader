@@ -1,0 +1,4 @@
+inherit: base.yaml
+name: e2_thresh_deskew
+preprocess: {adaptive_threshold: true, deskew: true}
+augment: {elastic: false, lighting: false, blur: false, jpeg: false, perspective: false, rotate: false}
