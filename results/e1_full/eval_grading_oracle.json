@@ -1,0 +1,34 @@
+{
+  "n_pages": 30,
+  "mode": "oracle",
+  "first_error_line_accuracy": 1.0,
+  "line_accuracy": 1.0,
+  "line_error_precision": 1.0,
+  "line_error_recall": 1.0,
+  "line_error_f1": 1.0,
+  "error_free_page_false_positive_rate": 0.0,
+  "n_error_free_pages": 13,
+  "n_error_pages": 17,
+  "per_error_type": {
+    "arithmetic": {
+      "accuracy": 1.0,
+      "n": 12
+    },
+    "none": {
+      "accuracy": 1.0,
+      "n": 13
+    },
+    "sign_flip": {
+      "accuracy": 1.0,
+      "n": 1
+    },
+    "wrong_distribution": {
+      "accuracy": 1.0,
+      "n": 2
+    },
+    "wrong_move": {
+      "accuracy": 1.0,
+      "n": 2
+    }
+  }
+}

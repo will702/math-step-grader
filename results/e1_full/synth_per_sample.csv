@@ -1,0 +1,301 @@
+image,ref,pred,token_errors
+data\synth\lines\test\images\l002700.png,6 x + 1 8,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002701.png,- 6 x + 6 > - 3 6,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002702.png,2 x - 2 0,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002703.png,x - 5 = 0 \cdot 3,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002704.png,\frac { 5 6 } { 3 2 },x = \frac { 1 } { 2 },5
+data\synth\lines\test\images\l002705.png,- 2 x = 1 8,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002706.png,8 x = - 2 4,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002707.png,- 5 x = - 1 2 - 8,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002708.png,- 2 x - 9 = 8,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002709.png,6 x + 2 8,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002710.png,\frac { 1 } { 4 },x = \frac { 1 } { 2 },3
+data\synth\lines\test\images\l002711.png,9 x = - 8 - 6 0,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002712.png,\frac { 2 7 } { 7 2 },x = \frac { 1 } { 2 },5
+data\synth\lines\test\images\l002713.png,x = 2 0 - 7,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002714.png,\frac { ( x + 4 ) ( x - 5 ) } { x + 4 },x = \frac { 1 } { 2 },14
+data\synth\lines\test\images\l002715.png,9 x = 2 2 - 4 5,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002716.png,4 ( x + 3 ),x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002717.png,2 ( x + 3 ) - 4 = 1 8,x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002718.png,4 x = 9 - 9,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002719.png,2 ( x + 9 ) = 1 8,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002720.png,x ^ { 2 } + 9 x + 1 8,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002721.png,3 x ( x + 3 ),x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002722.png,x + 5 = - 2 \cdot 6,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002723.png,x = - 5 a t a u x = 7,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002724.png,4 ( x + 7 ),x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002725.png,4 ( x + 6 ) = 1 2,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002726.png,\frac { ( x - 1 ) ( x - 6 ) } { x - 1 },x = \frac { 1 } { 2 },14
+data\synth\lines\test\images\l002727.png,\frac { ( x - 5 ) ( x + 6 ) } { x + 6 },x = \frac { 1 } { 2 },14
+data\synth\lines\test\images\l002728.png,x ^ { 6 + 6 },x = \frac { 1 } { 2 },6
+data\synth\lines\test\images\l002729.png,2 x - 1 2 = - 2 0,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002730.png,2,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002731.png,- 4 x < - 2 5 + 1,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002732.png,x < 1 8 + 5,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002733.png,- 6 x = - 2 4 + 5 4,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002734.png,x ^ { 2 } - 3 x - 2 8 = 0,x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002735.png,( x ^ { 8 } ) ^ { 5 },x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002736.png,( x ^ { 4 } ) ^ { 2 },x = \frac { 1 } { 2 },6
+data\synth\lines\test\images\l002737.png,( x - 5 ) ( 2 x - 7 ),x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002738.png,x ^ { 2 } - x + 7 x - 7,x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002739.png,x ^ { 2 } + 7 x + 1 0,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002740.png,- 2 ( x + 2 ) = - 2 0,x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002741.png,- 3 ( 3 x + 4 ) + 2 ( - 3 x + 4 ),x = \frac { 1 } { 2 },16
+data\synth\lines\test\images\l002742.png,x ^ { 2 } - 1 1 x + 3 0,x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002743.png,7 x = 5 3 - 1 1,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002744.png,x = - 4 - 4,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002745.png,( x - 4 ) ( x + 5 ) = 0,x = \frac { 1 } { 2 },11
+data\synth\lines\test\images\l002746.png,4 x = 1,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002747.png,( x - 5 ) ( x - 6 ),x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002748.png,- 5 x = - 1 0,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002749.png,( x ^ { 4 } ) ^ { 2 },x = \frac { 1 } { 2 },6
+data\synth\lines\test\images\l002750.png,( 3 x + 4 ) ( 2 x + 1 ),x = \frac { 1 } { 2 },11
+data\synth\lines\test\images\l002751.png,( x - 2 ) ( x + 8 ),x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002752.png,( x - 5 ) ( x + 8 ),x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002753.png,x = \frac { 8 1 } { 9 },x = \frac { 1 } { 2 },2
+data\synth\lines\test\images\l002754.png,7 x < 1 8 - 4,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002755.png,x = \frac { 0 } { - 5 },x = \frac { 1 } { 2 },3
+data\synth\lines\test\images\l002756.png,\frac { x - 4 } { 4 } = 5,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002757.png,x ^ { 2 } + 2 x - 8,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002758.png,x ^ { 5 } \cdot x ^ { 4 },x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002759.png,x = - \frac { 2 3 } { 7 },x = \frac { 1 } { 2 },4
+data\synth\lines\test\images\l002760.png,- 1 3 x - 3 9,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002761.png,- 7 x - 3 = 4 6,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002762.png,x - 5 = 6 \cdot 6,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002763.png,\frac { 4 \cdot 2 } { 8 \cdot 2 },x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002764.png,x ^ { 2 } - x + x - 1,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002765.png,x ^ { 2 } + x - 3 0,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002766.png,3 ( x + 6 ) ( x + 8 ) = 0,x = \frac { 1 } { 2 },12
+data\synth\lines\test\images\l002767.png,( x - 1 ) ( x - 8 ) = 0,x = \frac { 1 } { 2 },11
+data\synth\lines\test\images\l002768.png,x ^ { 5 \cdot 6 },x = \frac { 1 } { 2 },6
+data\synth\lines\test\images\l002769.png,3 ^ { 1 5 - 6 },x = \frac { 1 } { 2 },6
+data\synth\lines\test\images\l002770.png,3 x + 4 > - 2,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002771.png,4 x + 7 = - 9,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002772.png,5 ^ { 3 } \cdot 5 ^ { 4 },x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002773.png,4 x - 3 6,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002774.png,x - 9 = 3 \cdot 2,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002775.png,\frac { ( x - 3 ) ( x - 8 ) } { x - 3 },x = \frac { 1 } { 2 },14
+data\synth\lines\test\images\l002776.png,- 2 ( 5 x + 3 ) - 3 ( x + 4 ),x = \frac { 1 } { 2 },14
+data\synth\lines\test\images\l002777.png,x = - \frac { 4 7 } { 3 },x = \frac { 1 } { 2 },4
+data\synth\lines\test\images\l002778.png,3 x = 2 1,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002779.png,6 x + 3 = 1 0,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002780.png,3 x + 1 2 = - 1 3,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002781.png,x - 8 = - 3 \cdot 2,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002782.png,\frac { 5 ^ { 1 1 } } { 5 ^ { 3 } },x = \frac { 1 } { 2 },11
+data\synth\lines\test\images\l002783.png,x = \frac { 2 } { 3 },x = \frac { 1 } { 2 },2
+data\synth\lines\test\images\l002784.png,( 2 x + 2 ) ( 2 x + 1 ),x = \frac { 1 } { 2 },11
+data\synth\lines\test\images\l002785.png,2 x ^ { 2 } + 1 0 x - 4 8 = 0,x = \frac { 1 } { 2 },13
+data\synth\lines\test\images\l002786.png,2 ( x + 3 ) ( x + 6 ) = 0,x = \frac { 1 } { 2 },12
+data\synth\lines\test\images\l002787.png,\frac { 4 8 } { 3 0 },x = \frac { 1 } { 2 },6
+data\synth\lines\test\images\l002788.png,x = \frac { - 2 8 } { - 4 },x = \frac { 1 } { 2 },5
+data\synth\lines\test\images\l002789.png,2 x ^ { 2 } + 2 x - 3 x - 3,x = \frac { 1 } { 2 },11
+data\synth\lines\test\images\l002790.png,- 4 x < 3 6,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002791.png,( 2 x - 8 ) ( 2 x - 6 ),x = \frac { 1 } { 2 },11
+data\synth\lines\test\images\l002792.png,4 x - 3 2 = - 6 4,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002793.png,( x + 1 ) ( x + 9 ),x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002794.png,3 ( x - 7 ),x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002795.png,3 x ^ { 2 } + 6 x + 2 x + 4,x = \frac { 1 } { 2 },11
+data\synth\lines\test\images\l002796.png,( x - 1 ) ( 2 x - 3 ),x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002797.png,- 7 x = - 7 - 5 6,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002798.png,( x + 6 ) ( x - 9 ),x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002799.png,- 7 x + 1 0 = 1 0,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002800.png,( x - 5 ) ( x + 7 ),x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002801.png,- 7 ( x + 1 ) = - 2 8,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002802.png,- 5 x > 5 2 - 4 2,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002803.png,x ^ { 5 } \cdot x ^ { 4 },x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002804.png,x = 1 2 + 5,x = \frac { 1 } { 2 },6
+data\synth\lines\test\images\l002805.png,- 8 x + 7 0 = 6,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002806.png,6 x ^ { 2 } + 3 6 x,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002807.png,x = 1 a t a u x = 2,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002808.png,3 ( x - 2 ) ( x - 8 ) = 0,x = \frac { 1 } { 2 },12
+data\synth\lines\test\images\l002809.png,x = - 1 5 + 9,x = \frac { 1 } { 2 },6
+data\synth\lines\test\images\l002810.png,- 6 x - 6 = - 1 8,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002811.png,x = - 3 4,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002812.png,4 x ^ { 2 } - 4 x,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002813.png,8 x + 1 0 = 2 6,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002814.png,x + 2 = - 5 \cdot 5,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002815.png,x = 2 1 + 5,x = \frac { 1 } { 2 },6
+data\synth\lines\test\images\l002816.png,x ^ { 2 } - 1 0 x + 2 5 = 0,x = \frac { 1 } { 2 },11
+data\synth\lines\test\images\l002817.png,x = 4 8 - 1,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002818.png,- 6 x - 5 > 6 x + 1 0 3,x = \frac { 1 } { 2 },11
+data\synth\lines\test\images\l002819.png,x = 2 + 7,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002820.png,7 x = - 2 7 - 1 4,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002821.png,- 8 x - 3 2 - 1 2 x - 8,x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002822.png,\frac { x - 4 } { 6 } = - 4,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002823.png,- 7 x - x = 1 2 - 1 2,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002824.png,\frac { 3 ^ { 1 2 } } { 3 ^ { 3 } },x = \frac { 1 } { 2 },11
+data\synth\lines\test\images\l002825.png,2 x ^ { 2 } - x - 6,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002826.png,x = 3 0,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002827.png,x + 4 > 0 \cdot 6,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002828.png,3 x ^ { 2 } - 2 7 x + 2 4,x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002829.png,8 x = 7 8,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002830.png,x ^ { 2 } - 7 x + 1 0 = 0,x = \frac { 1 } { 2 },11
+data\synth\lines\test\images\l002831.png,x = - 5 a t a u x = 4,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002832.png,x ^ { 2 } + 7 x - 8 = 0,x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002833.png,6 x ^ { 2 } + 1 4 x - 4 0,x = \frac { 1 } { 2 },11
+data\synth\lines\test\images\l002834.png,- 8 x - 1 = 8,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002835.png,( x - 5 ) ( x + 1 ),x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002836.png,- 7 x > - 4 9,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002837.png,5 x = 2 6 - 4 6,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002838.png,3 x ^ { 2 } - 1 7 x - 5 6,x = \frac { 1 } { 2 },11
+data\synth\lines\test\images\l002839.png,2 x ^ { 2 } + 1 0 x - 6 x - 3 0,x = \frac { 1 } { 2 },14
+data\synth\lines\test\images\l002840.png,- 8 x < - 4 0,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002841.png,3 ^ { 4 } \cdot 3 ^ { 3 },x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002842.png,x = - \frac { 1 9 } { 3 },x = \frac { 1 } { 2 },3
+data\synth\lines\test\images\l002843.png,\frac { 4 \cdot 4 } { 5 \cdot 4 },x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002844.png,\frac { x ^ { 1 4 } } { x ^ { 6 } },x = \frac { 1 } { 2 },11
+data\synth\lines\test\images\l002845.png,\frac { ( x - 2 ) ( x - 3 ) } { x - 3 },x = \frac { 1 } { 2 },14
+data\synth\lines\test\images\l002846.png,\frac { ( x + 5 ) ( x + 6 ) } { x + 6 },x = \frac { 1 } { 2 },14
+data\synth\lines\test\images\l002847.png,\frac { 7 \cdot 6 } { 9 \cdot 6 },x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002848.png,x ^ { 2 } + 7 x + 1 0 = 0,x = \frac { 1 } { 2 },11
+data\synth\lines\test\images\l002849.png,6 x ( x - 2 ),x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002850.png,3 x = - 2 4,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002851.png,x > - 1 8 - 7,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002852.png,6 x - 4,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002853.png,- 9 x = 2,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002854.png,2 ( x - 3 ),x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002855.png,\frac { x ^ { 5 } } { x ^ { 3 } },x = \frac { 1 } { 2 },11
+data\synth\lines\test\images\l002856.png,x = 1 a t a u x = 8,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002857.png,( x - 4 ) ( x + 5 ) = 0,x = \frac { 1 } { 2 },11
+data\synth\lines\test\images\l002858.png,- 2 x = 2 6,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002859.png,( x - 2 ) ( x + 7 ),x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002860.png,- 5 x + 4 5 + 2 0 x + 5,x = \frac { 1 } { 2 },11
+data\synth\lines\test\images\l002861.png,x ^ { 2 } - 6 x + 9 x - 5 4,x = \frac { 1 } { 2 },12
+data\synth\lines\test\images\l002862.png,- 2 x - 8 = - 1 4,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002863.png,- 2 x + 7 = - 8 x + 5 5,x = \frac { 1 } { 2 },11
+data\synth\lines\test\images\l002864.png,6 ( x + 9 ),x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002865.png,- 6 x = 6 - 6,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002866.png,\frac { x ^ { 2 } - x - 1 2 } { x + 3 },x = \frac { 1 } { 2 },13
+data\synth\lines\test\images\l002867.png,- 5 x > - 2,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002868.png,\frac { x - 7 } { 4 } > - 3,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002869.png,- 3 x = 1 3,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002870.png,3 x ^ { 2 } - 2 1 x + 8 x - 5 6,x = \frac { 1 } { 2 },13
+data\synth\lines\test\images\l002871.png,x = - \frac { 1 7 } { 6 },x = \frac { 1 } { 2 },3
+data\synth\lines\test\images\l002872.png,5 x = 3 6 + 4,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002873.png,3 ^ { 9 - 5 },x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002874.png,\frac { 7 2 } { 3 2 },x = \frac { 1 } { 2 },5
+data\synth\lines\test\images\l002875.png,- 4 x - 2 8,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002876.png,- 4,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002877.png,6 x - 4 2,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002878.png,x = \frac { - 3 2 } { - 4 },x = \frac { 1 } { 2 },5
+data\synth\lines\test\images\l002879.png,1 9 5 3 1 2 5,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002880.png,- 2 x = - 2 1 + 1 7,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002881.png,x = \frac { 1 0 } { 3 },x = \frac { 1 } { 2 },2
+data\synth\lines\test\images\l002882.png,x ^ { 9 - 4 },x = \frac { 1 } { 2 },6
+data\synth\lines\test\images\l002883.png,x = \frac { - 1 2 } { 6 },x = \frac { 1 } { 2 },3
+data\synth\lines\test\images\l002884.png,- 6 x + 7 = - 4 x - 5,x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002885.png,- 4 x - 5 = 5 x - 1 9,x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002886.png,( 3 x - 7 ) ( x + 2 ),x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002887.png,- 1 0 x = 9 0,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002888.png,x = 1 a t a u x = 6,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002889.png,x ^ { 2 } - 1 2 x + 3 6 = 0,x = \frac { 1 } { 2 },11
+data\synth\lines\test\images\l002890.png,5 x = - 4 7 + 7,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002891.png,( x + 6 ) ( x + 7 ),x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002892.png,8 x - 1 5 = - 2 0,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002893.png,- 2 x - 6 = 6 x - 7 8,x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002894.png,x ^ { 2 } + 5 x = 0,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002895.png,4 x ^ { 2 } - 4 x + 1 4 x - 1 4,x = \frac { 1 } { 2 },14
+data\synth\lines\test\images\l002896.png,- 5 x = - 5 3 + 8,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002897.png,x = \frac { - 3 0 } { 6 },x = \frac { 1 } { 2 },4
+data\synth\lines\test\images\l002898.png,x ^ { 4 8 },x = \frac { 1 } { 2 },6
+data\synth\lines\test\images\l002899.png,x > 1 8 - 6,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002900.png,x = 5 a t a u x = 7,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002901.png,x = \frac { 3 9 } { 1 3 },x = \frac { 1 } { 2 },4
+data\synth\lines\test\images\l002902.png,- 2 x = - 6 - 2,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002903.png,x ^ { 2 } + 3 x + 2,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002904.png,x = 2 0 - 9,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002905.png,x < \frac { - 7 } { 7 },x = \frac { 1 } { 2 },4
+data\synth\lines\test\images\l002906.png,5 x = 4 5,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002907.png,3 ^ { 1 0 - 2 },x = \frac { 1 } { 2 },5
+data\synth\lines\test\images\l002908.png,( x + 1 ) ( x - 5 ),x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002909.png,- 4 ( x + 4 ) > 1 0,x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002910.png,\frac { x + 8 } { 6 } < - 6,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002911.png,- 9 x + 1 1 = 6 5,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002912.png,7 x = - 2 1,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002913.png,4 x ^ { 2 } - 3 2 x,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002914.png,8 x > - 4 4 + 4,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002915.png,\frac { x + 5 } { 2 } < 8,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002916.png,x ^ { 2 } + 5 x - 6 = 0,x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002917.png,5 x ^ { 2 } + 5 x,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002918.png,1 2 x - 1 2,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002919.png,x > 5,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002920.png,- 7 x > - 3 4 - 8,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002921.png,- 6 x - 1 2 = - 1 9,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002922.png,x = - \frac { 2 2 } { 5 },x = \frac { 1 } { 2 },4
+data\synth\lines\test\images\l002923.png,x ^ { 2 } + 2 x - 2 4,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002924.png,5 x + 4 5,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002925.png,4 ( x + 9 ) - 5 = 3 9,x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002926.png,1 3 x,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002927.png,\frac { ( x + 1 ) ( x + 3 ) } { x + 1 },x = \frac { 1 } { 2 },14
+data\synth\lines\test\images\l002928.png,( x ^ { 5 } ) ^ { 2 },x = \frac { 1 } { 2 },6
+data\synth\lines\test\images\l002929.png,2 6 x + 1 6,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002930.png,( x - 5 ) ( x + 7 ),x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002931.png,1 2 5,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002932.png,2 7,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002933.png,- 7 x = - 2 - 1 0,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002934.png,x ^ { 2 } + 1 3 x + 4 2,x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002935.png,\frac { ( x + 1 ) ( x + 8 ) } { x + 1 },x = \frac { 1 } { 2 },14
+data\synth\lines\test\images\l002936.png,x = - 7 a t a u x = - 2,x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002937.png,- 7 ( x - 4 ) = 1 4,x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002938.png,8 x > - 1 2 - 1 2,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002939.png,\frac { ( x + 2 ) ( x - 8 ) } { x - 8 },x = \frac { 1 } { 2 },14
+data\synth\lines\test\images\l002940.png,2 ( x + 6 ) ( x - 8 ) = 0,x = \frac { 1 } { 2 },12
+data\synth\lines\test\images\l002941.png,2 ^ { 7 + 3 },x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002942.png,x = - 6 a t a u x = 3,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002943.png,x ^ { 2 } - x + 6 x - 6,x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002944.png,- 6 x - 4 = 5 0,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002945.png,( x + 6 ) ( x + 9 ),x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002946.png,- 5 x + 3 1,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002947.png,- 3 ( x + 2 ) > 1 5,x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002948.png,- 5 ( x + 7 ) - 4 ( 2 x - 3 ),x = \frac { 1 } { 2 },13
+data\synth\lines\test\images\l002949.png,\frac { x + 4 } { 3 } = 6,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002950.png,- 5 ( 3 x + 6 ) + 5 ( - 4 x + 8 ),x = \frac { 1 } { 2 },16
+data\synth\lines\test\images\l002951.png,x = - 3 1,x = \frac { 1 } { 2 },6
+data\synth\lines\test\images\l002952.png,x ^ { 1 5 - 6 },x = \frac { 1 } { 2 },5
+data\synth\lines\test\images\l002953.png,x - 5 = - 3 \cdot 3,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002954.png,- 4 x = 4 4 - 8,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002955.png,2 x = 1 8 - 1 0,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002956.png,4 x > - 1 8 + 2 4,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002957.png,x = - \frac { 1 } { 6 },x = \frac { 1 } { 2 },2
+data\synth\lines\test\images\l002958.png,- 4 ( x - 9 ) = 2 8,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002959.png,2 x ^ { 2 } - 1 8 x + 2 8,x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002960.png,\frac { 5 ^ { 4 } } { 5 ^ { 2 } },x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002961.png,x - 9 < 0 \cdot 3,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002962.png,2 x ^ { 2 } + 2 0 x + 3 2,x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002963.png,\frac { 1 8 } { 1 6 },x = \frac { 1 } { 2 },5
+data\synth\lines\test\images\l002964.png,4 x > 5 4 - 3 4,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002965.png,- 3 x = - 1 7 + 8,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002966.png,6 ( x + 1 ),x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002967.png,\frac { x - 9 } { 2 } = - 6,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002968.png,x - 8 = 4 \cdot 5,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002969.png,7 x - 8 = - 8,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002970.png,x + 1 = 2 \cdot 4,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002971.png,x = \frac { 1 8 } { - 9 },x = \frac { 1 } { 2 },3
+data\synth\lines\test\images\l002972.png,3 x ^ { 2 } - x - 1 0,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002973.png,2 ( - 4 x - 4 ) - 4 ( 3 x + 5 ),x = \frac { 1 } { 2 },15
+data\synth\lines\test\images\l002974.png,3 x + 1 8,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002975.png,- 5 x = 9,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002976.png,\frac { 4 \cdot 9 } { 7 \cdot 9 },x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002977.png,2 x ^ { 2 } + 4 x - 8 x - 1 6,x = \frac { 1 } { 2 },13
+data\synth\lines\test\images\l002978.png,2 x ^ { 2 } + 4 x = 0,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002979.png,\frac { 3 ^ { 8 } } { 3 ^ { 6 } },x = \frac { 1 } { 2 },11
+data\synth\lines\test\images\l002980.png,\frac { x ^ { 2 } + 1 0 x + 2 5 } { x + 5 },x = \frac { 1 } { 2 },15
+data\synth\lines\test\images\l002981.png,x > 6 - 3,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002982.png,5 ( x + 4 ),x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002983.png,2 x < 2,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002984.png,- 5 x < 4 8 - 3,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002985.png,x = \frac { 3 6 } { 9 },x = \frac { 1 } { 2 },3
+data\synth\lines\test\images\l002986.png,\frac { x - 3 } { 3 } = - 3,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002987.png,- 9 x + 1 0 = 9 1,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002988.png,\frac { 4 \cdot 5 } { 8 \cdot 5 },x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002989.png,2 ^ { 9 } \cdot 2 ^ { 3 },x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002990.png,\frac { 2 ^ { 1 3 } } { 2 ^ { 6 } },x = \frac { 1 } { 2 },10
+data\synth\lines\test\images\l002991.png,x ^ { 2 } + x - 7 2,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002992.png,x = - 3 8,x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002993.png,\frac { 4 \cdot 2 } { 2 \cdot 2 },x = \frac { 1 } { 2 },7
+data\synth\lines\test\images\l002994.png,x < \frac { - 1 8 } { - 2 },x = \frac { 1 } { 2 },4
+data\synth\lines\test\images\l002995.png,5 x = - 3 5,x = \frac { 1 } { 2 },8
+data\synth\lines\test\images\l002996.png,\frac { 1 } { 4 },x = \frac { 1 } { 2 },3
+data\synth\lines\test\images\l002997.png,- 8 x + 4 4 = 3 6,x = \frac { 1 } { 2 },9
+data\synth\lines\test\images\l002998.png,x = 2 8,x = \frac { 1 } { 2 },6
+data\synth\lines\test\images\l002999.png,( x - 7 ) ( x + 1 ),x = \frac { 1 } { 2 },9

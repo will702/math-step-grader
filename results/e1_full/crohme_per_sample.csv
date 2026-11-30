@@ -1,0 +1,501 @@
+image,ref,pred,token_errors
+data\crohme\test\images\000000.png,[ e ],x = \frac { 1 } { 2 },9
+data\crohme\test\images\000001.png,A . A,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000002.png,3 . 8,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000003.png,F . G,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000004.png,7 + 7,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000005.png,- 9 9,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000006.png,8 + 8,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000007.png,x - y,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000008.png,x + h,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000009.png,y > x,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000010.png,9 x 9,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000011.png,V . C,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000012.png,6 + 6,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000013.png,x - y,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000014.png,B . 1,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000015.png,x > b,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000016.png,N . n,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000017.png,9 + 9,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000018.png,x + y,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000019.png,k ! > 0,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000020.png,3 . 1 4,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000021.png,\{ h \},x = \frac { 1 } { 2 },9
+data\crohme\test\images\000022.png,- 9 9 9,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000023.png,\{ a \},x = \frac { 1 } { 2 },9
+data\crohme\test\images\000024.png,x x y y,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000025.png,I + I I,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000026.png,\pi \pi,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000027.png,+ c . c,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000028.png,b \in T,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000029.png,p \geq 7,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000030.png,n \geq 8,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000031.png,- \log 2,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000032.png,n \neq 8,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000033.png,n \geq 9,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000034.png,\sin k x,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000035.png,\cos x m,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000036.png,\int d E,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000037.png,j \neq 9,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000038.png,l \log l,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000039.png,x \geq X,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000040.png,x \geq c,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000041.png,1 \div 3,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000042.png,0 \div 4,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000043.png,\int d z,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000044.png,n \log n,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000045.png,2 \log b,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000046.png,a \neq i,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000047.png,d \geq 7,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000048.png,u \log u,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000049.png,\int C C,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000050.png,\int d y,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000051.png,x \neq a,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000052.png,h \log h,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000053.png,\int d 1,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000054.png,x \neq z,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000055.png,\int d x,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000056.png,s \neq t,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000057.png,\cos k x,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000058.png,a \neq e,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000059.png,x \neq y,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000060.png,\int d k,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000061.png,y \geq x,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000062.png,\int d f,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000063.png,v \log v,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000064.png,- \log E,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000065.png,x \geq 1,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000066.png,C ^ { 2 },x = \frac { 1 } { 2 },6
+data\crohme\test\images\000067.png,M _ { 3 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000068.png,w _ { 3 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000069.png,3 . 1 . 3,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000070.png,V _ { p },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000071.png,P _ { m },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000072.png,T _ { c },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000073.png,S ^ { 3 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000074.png,S ^ { m },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000075.png,M _ { 5 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000076.png,T _ { 0 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000077.png,T ^ { 4 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000078.png,T ^ { n },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000079.png,A \times A,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000080.png,\sin z = 1,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000081.png,P = \sum p,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000082.png,8 \times 8,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000083.png,8 \times 8,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000084.png,h \times h,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000085.png,A n \log n,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000086.png,n \times n,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000087.png,f \times f,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000088.png,X \times X,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000089.png,k \times k,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000090.png,a \times a,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000091.png,B \times B,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000092.png,6 \times 6,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000093.png,7 \times 7,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000094.png,7 \times 7,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000095.png,9 \times 9,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000096.png,\sin ( t ),x = \frac { 1 } { 2 },9
+data\crohme\test\images\000097.png,Y \times Y,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000098.png,1 \div 1 0,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000099.png,u \times u,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000100.png,v \times v,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000101.png,z = \tan x,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000102.png,\sin ( x ),x = \frac { 1 } { 2 },9
+data\crohme\test\images\000103.png,- 1 \div 3,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000104.png,y \neq a x,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000105.png,\cos ( a ),x = \frac { 1 } { 2 },9
+data\crohme\test\images\000106.png,+ 2 ( - 2 ),x = \frac { 1 } { 2 },8
+data\crohme\test\images\000107.png,P x P = - x,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000108.png,A = F + A F,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000109.png,C _ { x x },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000110.png,y x = q x y,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000111.png,- n + p + j,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000112.png,0 . 7 7 7 1,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000113.png,- 0 . 9 8 8,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000114.png,x + x ( a ),x = \frac { 1 } { 2 },8
+data\crohme\test\images\000115.png,+ x _ { 3 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000116.png,8 . 0 7 7 7,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000117.png,e _ { + 3 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000118.png,y = y ( x ),x = \frac { 1 } { 2 },8
+data\crohme\test\images\000119.png,- 9 . 7 7 8,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000120.png,- x _ { 9 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000121.png,1 - x + i y,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000122.png,h _ { y y },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000123.png,h _ { z z },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000124.png,z = x + i p,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000125.png,x = - n + f,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000126.png,\sum S S = S,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000127.png,r = 1 \div n,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000128.png,p = 1 \div m,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000129.png,\{ \infty \},x = \frac { 1 } { 2 },9
+data\crohme\test\images\000130.png,i = 1 \div N,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000131.png,A = 0 \div 5,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000132.png,1 0 \div 3 0,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000133.png,3 0 \div 3 5,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000134.png,z = \cos 2 x,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000135.png,( 1 \div a ),x = \frac { 1 } { 2 },8
+data\crohme\test\images\000136.png,- \sqrt { 3 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000137.png,x - x _ { o },x = \frac { 1 } { 2 },6
+data\crohme\test\images\000138.png,\sqrt { - g },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000139.png,r \sin \theta,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000140.png,\cos 2 \gamma,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000141.png,\sqrt { - h },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000142.png,\tan \phi = B,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000143.png,\tan \phi = b,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000144.png,r \sin \theta,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000145.png,x + x ^ { t },x = \frac { 1 } { 2 },6
+data\crohme\test\images\000146.png,\tan 2 \theta,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000147.png,\sqrt { - 1 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000148.png,\int F \neq 0,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000149.png,\sqrt { i z },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000150.png,\int B \neq 0,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000151.png,2 \cos \alpha,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000152.png,\sqrt { z w },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000153.png,\sqrt { - n },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000154.png,\sin \gamma L,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000155.png,A B C = C B A,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000156.png,x > x _ { o },x = \frac { 1 } { 2 },6
+data\crohme\test\images\000157.png,( 3 . 1 . 5 ),x = \frac { 1 } { 2 },8
+data\crohme\test\images\000158.png,L \sin \theta,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000159.png,( 2 . 7 . 1 ),x = \frac { 1 } { 2 },9
+data\crohme\test\images\000160.png,h = \tan \phi,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000161.png,+ \sqrt { 3 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000162.png,x + y + z = 1,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000163.png,e > e _ { c },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000164.png,\int C _ { 4 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000165.png,\cos a = 0 . 2,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000166.png,n ! \times n !,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000167.png,\sin z < \beta,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000168.png,( \log y ) / y,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000169.png,\int C _ { 6 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000170.png,x = \cos ( q ),x = \frac { 1 } { 2 },7
+data\crohme\test\images\000171.png,\sum d _ { x },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000172.png,\int X _ { 8 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000173.png,\int C _ { p },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000174.png,\sum p _ { i },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000175.png,\int A _ { m },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000176.png,\int ( B + F ),x = \frac { 1 } { 2 },9
+data\crohme\test\images\000177.png,\int p d x = 1,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000178.png,\sin ^ { 2 } x,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000179.png,\sin z = \beta,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000180.png,\sum n _ { i },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000181.png,\log p _ { 0 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000182.png,\tan \beta = 1,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000183.png,\log ( 1 - x ),x = \frac { 1 } { 2 },8
+data\crohme\test\images\000184.png,\int L _ { 0 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000185.png,\int H _ { 3 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000186.png,\tan ( \pi z ),x = \frac { 1 } { 2 },9
+data\crohme\test\images\000187.png,w = \tan \beta,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000188.png,\int e R ( e ),x = \frac { 1 } { 2 },9
+data\crohme\test\images\000189.png,\beta = \cos b,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000190.png,\log r _ { h },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000191.png,\gamma = \cos c,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000192.png,\exists p ( k ),x = \frac { 1 } { 2 },9
+data\crohme\test\images\000193.png,x \rightarrow y,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000194.png,T = \tan \theta,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000195.png,\sin ( \theta ),x = \frac { 1 } { 2 },9
+data\crohme\test\images\000196.png,\cos ( \alpha ),x = \frac { 1 } { 2 },9
+data\crohme\test\images\000197.png,a \leq x \leq b,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000198.png,- 1 9 . 9 4 6 9,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000199.png,\sqrt { 1 + x },x = \frac { 1 } { 2 },6
+data\crohme\test\images\000200.png,\sin \pi \alpha,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000201.png,\sin \theta = 1,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000202.png,\log | \sin q |,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000203.png,E = \tan \alpha,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000204.png,\sum \alpha = 0,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000205.png,\sqrt { 8 \pi },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000206.png,\pm \sqrt { 3 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000207.png,\forall a \in I,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000208.png,\pm \sqrt { u },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000209.png,x \rightarrow x,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000210.png,b = \sin \alpha,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000211.png,\sin \alpha = 0,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000212.png,\forall x \in M,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000213.png,\sqrt { 4 \pi },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000214.png,\exists g \in G,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000215.png,- 9 \sqrt { 7 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000216.png,\sqrt { x - 4 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000217.png,\sqrt { 1 - x },x = \frac { 1 } { 2 },6
+data\crohme\test\images\000218.png,\tan \theta < 0,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000219.png,1 \neq 2 \neq 3,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000220.png,y \geq x \geq 0,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000221.png,\sqrt { 7 } + 1,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000222.png,x \geq y \geq z,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000223.png,\sqrt { 1 + y },x = \frac { 1 } { 2 },6
+data\crohme\test\images\000224.png,\infty + \infty,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000225.png,b = \sin \theta,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000226.png,z = \tan \alpha,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000227.png,Y \rightarrow Y,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000228.png,\sum 1 = \infty,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000229.png,X \rightarrow X,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000230.png,f ( R ) = \tan R,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000231.png,\log \cos \theta,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000232.png,2 \pi n = \int B,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000233.png,T ( x ) = \tan x,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000234.png,"- 0 , 4 6 \div 1",x = \frac { 1 } { 2 },9
+data\crohme\test\images\000235.png,\int \sqrt { g },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000236.png,\int f ( x ) d x,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000237.png,\int d ^ { 2 } x,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000238.png,y \geq y _ { 1 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000239.png,\sin ^ { 2 } 2 q,x = \frac { 1 } { 2 },6
+data\crohme\test\images\000240.png,n m a x = \infty,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000241.png,\int \sqrt { V },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000242.png,x ^ { 2 } \log x,x = \frac { 1 } { 2 },6
+data\crohme\test\images\000243.png,f ( x ) = \sin x,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000244.png,y = \cos ( 2 x ),x = \frac { 1 } { 2 },8
+data\crohme\test\images\000245.png,x ^ { p } \log x,x = \frac { 1 } { 2 },6
+data\crohme\test\images\000246.png,r = z \tan \alpha,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000247.png,a x + b y + c = 0,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000248.png,6 + 6 + 1 6 = 2 8,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000249.png,\sqrt { \beta } H,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000250.png,\frac { 1 } { c },x = \frac { 1 } { 2 },3
+data\crohme\test\images\000251.png,\alpha = 1 \div 4,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000252.png,\frac { b } { a },x = \frac { 1 } { 2 },4
+data\crohme\test\images\000253.png,y = x _ { 0 } - x,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000254.png,\frac { 4 } { 9 },x = \frac { 1 } { 2 },4
+data\crohme\test\images\000255.png,\frac { 9 } { 4 },x = \frac { 1 } { 2 },4
+data\crohme\test\images\000256.png,\frac { 9 } { 8 },x = \frac { 1 } { 2 },4
+data\crohme\test\images\000257.png,\frac { 7 } { 9 },x = \frac { 1 } { 2 },4
+data\crohme\test\images\000258.png,\frac { 0 } { 0 },x = \frac { 1 } { 2 },4
+data\crohme\test\images\000259.png,x = x _ { 4 } + x,x = \frac { 1 } { 2 },6
+data\crohme\test\images\000260.png,x ^ { 2 } + x - 1,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000261.png,\pm \sqrt { - 1 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000262.png,\frac { 1 } { x },x = \frac { 1 } { 2 },3
+data\crohme\test\images\000263.png,"\forall i , j , k",x = \frac { 1 } { 2 },9
+data\crohme\test\images\000264.png,\frac { 7 } { 6 },x = \frac { 1 } { 2 },4
+data\crohme\test\images\000265.png,1 . 1 + 0 . 0 1 i,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000266.png,\frac { a } { c },x = \frac { 1 } { 2 },4
+data\crohme\test\images\000267.png,\log ( z \log z ),x = \frac { 1 } { 2 },9
+data\crohme\test\images\000268.png,\int a = s \int b,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000269.png,6 9 6 7 2 9 6 0 0,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000270.png,\frac { 1 } { n },x = \frac { 1 } { 2 },3
+data\crohme\test\images\000271.png,\frac { l } { x },x = \frac { 1 } { 2 },4
+data\crohme\test\images\000272.png,( x + y ) ^ { n },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000273.png,a + b \sqrt { n },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000274.png,\int \int d z d w,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000275.png,- b \leq x \leq b,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000276.png,\frac { 9 } { 5 },x = \frac { 1 } { 2 },4
+data\crohme\test\images\000277.png,( x y + y x ) / 2,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000278.png,\frac { 5 } { 8 },x = \frac { 1 } { 2 },4
+data\crohme\test\images\000279.png,\frac { x } { x },x = \frac { 1 } { 2 },4
+data\crohme\test\images\000280.png,- a \leq x \leq a,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000281.png,4 = 1 + 1 + 1 + 1,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000282.png,\sin \theta \neq 0,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000283.png,[ a ] \times [ b ],x = \frac { 1 } { 2 },9
+data\crohme\test\images\000284.png,\cos \beta _ { n },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000285.png,y = \cos ^ { 2 } x,x = \frac { 1 } { 2 },6
+data\crohme\test\images\000286.png,R ^ { n } + \dots,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000287.png,\int \sqrt { g } R,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000288.png,\sqrt { y } \log y,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000289.png,[ b ] \times [ b ],x = \frac { 1 } { 2 },9
+data\crohme\test\images\000290.png,1 . 8 \times 1 . 6,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000291.png,t \times t = 1 + t,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000292.png,x = \sin ^ { 2 } q,x = \frac { 1 } { 2 },5
+data\crohme\test\images\000293.png,2 . 4 \times 1 . 2,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000294.png,y = \cos ^ { 2 } z,x = \frac { 1 } { 2 },6
+data\crohme\test\images\000295.png,1 9 9 \times 1 9 9,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000296.png,\sqrt { \Delta m },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000297.png,\int d ^ { 1 0 } x,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000298.png,\sqrt { \theta } a,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000299.png,\tan \theta \geq 0,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000300.png,\int d ^ { 4 } x c,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000301.png,x ^ { 6 } + \dots,x = \frac { 1 } { 2 },6
+data\crohme\test\images\000302.png,2 . 0 \times 1 . 0,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000303.png,1 - v = z + x - z x,x = \frac { 1 } { 2 },10
+data\crohme\test\images\000304.png,\frac { 1 } { 3 ! },x = \frac { 1 } { 2 },4
+data\crohme\test\images\000305.png,( 1 + \sqrt { 7 } ),x = \frac { 1 } { 2 },8
+data\crohme\test\images\000306.png,P ^ { x } P ^ { x },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000307.png,\cos 4 \alpha = - 1,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000308.png,\frac { \pi } { n },x = \frac { 1 } { 2 },4
+data\crohme\test\images\000309.png,8 n - 8 = 8 - 8 = 0,x = \frac { 1 } { 2 },10
+data\crohme\test\images\000310.png,\sqrt [ 4 ] { - g },x = \frac { 1 } { 2 },8
+data\crohme\test\images\000311.png,a _ { a a } ^ { a },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000312.png,\dots b a b \dots,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000313.png,x _ { a } x _ { a },x = \frac { 1 } { 2 },6
+data\crohme\test\images\000314.png,- 3 + 4 \sqrt { n },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000315.png,\sqrt { c _ { i } },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000316.png,\int f g = \int g f,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000317.png,\cos ^ { 2 } \theta,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000318.png,x \rightarrow x + y,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000319.png,p ^ { k } x ^ { k },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000320.png,\sin ^ { 2 } \sigma,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000321.png,\sin ^ { 2 } \theta,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000322.png,8 + 7 + 7 + 4 = 2 6,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000323.png,x ^ { a } y ^ { a },x = \frac { 1 } { 2 },6
+data\crohme\test\images\000324.png,\int d y f ( y ) = 1,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000325.png,r ^ { m } \sin ( r ),x = \frac { 1 } { 2 },8
+data\crohme\test\images\000326.png,z = \tan ( c r ) / c,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000327.png,x \geq \sqrt { - b },x = \frac { 1 } { 2 },6
+data\crohme\test\images\000328.png,\sigma \sigma \sigma,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000329.png,0 . 5 4 \div 1 . 2 8,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000330.png,\sqrt { - \Delta c },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000331.png,\infty \times \infty,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000332.png,| x + y | \geq | x |,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000333.png,\int \beta ( x ) d x,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000334.png,x \rightarrow \infty,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000335.png,\sqrt { \alpha + c },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000336.png,A ( t ) = \sin ( t ),x = \frac { 1 } { 2 },9
+data\crohme\test\images\000337.png,\sin ( k _ { n } x ),x = \frac { 1 } { 2 },8
+data\crohme\test\images\000338.png,( \sin x ) ^ { - 1 },x = \frac { 1 } { 2 },8
+data\crohme\test\images\000339.png,"8 , 3 9 3 3 9 8 5 8 2",x = \frac { 1 } { 2 },11
+data\crohme\test\images\000340.png,[ x ] + [ y ] + [ z ],x = \frac { 1 } { 2 },10
+data\crohme\test\images\000341.png,b = - c = \sin \alpha,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000342.png,8 \times 8 \times 2 8,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000343.png,"- y , - y , - y , - y",x = \frac { 1 } { 2 },11
+data\crohme\test\images\000344.png,\pm \frac { 1 } { 6 },x = \frac { 1 } { 2 },3
+data\crohme\test\images\000345.png,\frac { 1 } { n + x },x = \frac { 1 } { 2 },5
+data\crohme\test\images\000346.png,x = [ x ] + f _ { x },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000347.png,\sum _ { n } \int d x,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000348.png,- \infty < x < \infty,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000349.png,x = [ x ] + f _ { x },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000350.png,- \sin ^ { 2 } \theta,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000351.png,x = - 2 + \sqrt { 3 },x = \frac { 1 } { 2 },5
+data\crohme\test\images\000352.png,x ^ { 9 } - x ^ { 8 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000353.png,e ^ { - A } A ^ { A },x = \frac { 1 } { 2 },8
+data\crohme\test\images\000354.png,a x = b a n d y a = b,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000355.png,\int \alpha ( x ) d x,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000356.png,f ( x ) = \sqrt { x },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000357.png,\int \sqrt { \gamma },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000358.png,m = 2 \tan \Delta \pi,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000359.png,\sin ^ { 2 } x \leq 1,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000360.png,| x y | = | x | | y |,x = \frac { 1 } { 2 },10
+data\crohme\test\images\000361.png,f _ { x } = x - [ x ],x = \frac { 1 } { 2 },10
+data\crohme\test\images\000362.png,\sum _ { a } X _ { a },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000363.png,0 \leq x \leq + \infty,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000364.png,\sum _ { a } n _ { a },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000365.png,\sum _ { b } k _ { b },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000366.png,- 0 . 7 3 \div 0 . 5 4,x = \frac { 1 } { 2 },10
+data\crohme\test\images\000367.png,\sum _ { a } p _ { a },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000368.png,- \infty \leq x \leq 0,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000369.png,\sum _ { i } Y _ { i },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000370.png,1 + 4 + 6 + 4 + 1 = 1 6,x = \frac { 1 } { 2 },12
+data\crohme\test\images\000371.png,q ^ { 2 } = \tan \theta,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000372.png,\frac { 7 } { 1 6 } + 6,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000373.png,X ^ { 7 } + i X ^ { 8 },x = \frac { 1 } { 2 },9
+data\crohme\test\images\000374.png,\frac { 7 } { 1 6 } + 7,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000375.png,x g ^ { - 1 } g y = x y,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000376.png,b ^ { x } a ^ { y + n },x = \frac { 1 } { 2 },9
+data\crohme\test\images\000377.png,\lim q _ { n } = \alpha,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000378.png,- b \leq x ( p ) \leq b,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000379.png,( 7 3 ) ( 3 7 ) ( 7 7 ),x = \frac { 1 } { 2 },12
+data\crohme\test\images\000380.png,"( - \log x , - \log y )",x = \frac { 1 } { 2 },9
+data\crohme\test\images\000381.png,y _ { 0 } \leq y \leq L,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000382.png,5 + 2 + 4 + 4 + 3 = 1 8,x = \frac { 1 } { 2 },12
+data\crohme\test\images\000383.png,\frac { 7 } { 1 6 } + 9,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000384.png,x = | a - b | + 1 + 2 n,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000385.png,x _ { o } \leq x \leq L,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000386.png,\frac { 3 k } { k + 2 },x = \frac { 1 } { 2 },6
+data\crohme\test\images\000387.png,\frac { 2 n } { n + 1 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000388.png,( 3 3 ) ^ { 3 } ( 7 3 ),x = \frac { 1 } { 2 },10
+data\crohme\test\images\000389.png,c _ { a } ( x _ { a } ),x = \frac { 1 } { 2 },9
+data\crohme\test\images\000390.png,x ^ { 8 } + i x ^ { 9 },x = \frac { 1 } { 2 },8
+data\crohme\test\images\000391.png,4 + 7 + 7 + 1 + 1 = 2 0,x = \frac { 1 } { 2 },10
+data\crohme\test\images\000392.png,x ^ { i } + d x ^ { i },x = \frac { 1 } { 2 },8
+data\crohme\test\images\000393.png,4 8 ! / ( 1 7 ! 3 1 ! ),x = \frac { 1 } { 2 },11
+data\crohme\test\images\000394.png,f ( x ) = \log ( x + c ),x = \frac { 1 } { 2 },10
+data\crohme\test\images\000395.png,\sum ( n + a ) ^ { - s },x = \frac { 1 } { 2 },9
+data\crohme\test\images\000396.png,+ 2 - 2 + 2 - 2 + \dots,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000397.png,\tan M = \sin M / \cos M,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000398.png,\sqrt { B _ { \infty } },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000399.png,\frac { h } { 2 } \log h,x = \frac { 1 } { 2 },5
+data\crohme\test\images\000400.png,v = ( \tan y _ { 0 } ) u,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000401.png,\sum _ { P } n _ { P } P,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000402.png,\log ( 1 - x ) + 2 x = 0,x = \frac { 1 } { 2 },10
+data\crohme\test\images\000403.png,s ( x ) = \sin ( \pi x ),x = \frac { 1 } { 2 },10
+data\crohme\test\images\000404.png,\int T ( z ) v ( z ) d z,x = \frac { 1 } { 2 },11
+data\crohme\test\images\000405.png,E \times \dots \times E,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000406.png,\int \sqrt { h } T ( x ),x = \frac { 1 } { 2 },8
+data\crohme\test\images\000407.png,( 2 n + 3 ) + n = 3 n + 3,x = \frac { 1 } { 2 },13
+data\crohme\test\images\000408.png,8 = 2 + 2 + 1 + 1 + 1 + 1,x = \frac { 1 } { 2 },11
+data\crohme\test\images\000409.png,B \rightarrow \tan \theta,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000410.png,\sqrt { 2 n _ { k } + 1 },x = \frac { 1 } { 2 },8
+data\crohme\test\images\000411.png,x = \frac { v } { 1 + v },x = \frac { 1 } { 2 },4
+data\crohme\test\images\000412.png,\frac { 1 } { x ^ { 6 } },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000413.png,x ^ { p + 1 } - x ^ { 9 },x = \frac { 1 } { 2 },8
+data\crohme\test\images\000414.png,- a \leq x _ { 1 } \leq a,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000415.png,\frac { n } { k + n + 1 },x = \frac { 1 } { 2 },8
+data\crohme\test\images\000416.png,- \frac { 9 9 2 } { 9 9 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000417.png,| | x | | = | a | + | b |,x = \frac { 1 } { 2 },11
+data\crohme\test\images\000418.png,f _ { 0 } > f > f _ { 1 },x = \frac { 1 } { 2 },10
+data\crohme\test\images\000419.png,- 2 \log ( 2 ) \log ( r ),x = \frac { 1 } { 2 },10
+data\crohme\test\images\000420.png,\sqrt { 1 + r m _ { a } },x = \frac { 1 } { 2 },9
+data\crohme\test\images\000421.png,\tan \theta = F _ { 7 8 },x = \frac { 1 } { 2 },8
+data\crohme\test\images\000422.png,x ^ { p - 3 } - x ^ { p },x = \frac { 1 } { 2 },9
+data\crohme\test\images\000423.png,+ 2 ( 7 + 8 - 8 + 8 - 8 ),x = \frac { 1 } { 2 },13
+data\crohme\test\images\000424.png,+ 1 - 1 + 1 - 1 + 1 = + 1,x = \frac { 1 } { 2 },12
+data\crohme\test\images\000425.png,x _ { 2 } = x \sin \theta,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000426.png,"a , b \dots 0 \div d - 1",x = \frac { 1 } { 2 },9
+data\crohme\test\images\000427.png,x _ { 2 } < x < x _ { 1 },x = \frac { 1 } { 2 },9
+data\crohme\test\images\000428.png,z = \frac { x } { 1 + x },x = \frac { 1 } { 2 },5
+data\crohme\test\images\000429.png,B _ { 2 3 } = \tan \theta,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000430.png,c = c _ { 1 } + c _ { 2 },x = \frac { 1 } { 2 },6
+data\crohme\test\images\000431.png,u ( x + b ) = u ( x - b ),x = \frac { 1 } { 2 },12
+data\crohme\test\images\000432.png,\sin \theta = F _ { 0 6 },x = \frac { 1 } { 2 },8
+data\crohme\test\images\000433.png,\sqrt { 2 + \sqrt { 2 } },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000434.png,k . y ( 1 ) = k . y ( 0 ),x = \frac { 1 } { 2 },12
+data\crohme\test\images\000435.png,2 [ y ] = 3 [ x ] = [ t ],x = \frac { 1 } { 2 },12
+data\crohme\test\images\000436.png,\sqrt { 3 + \sqrt { 3 } },x = \frac { 1 } { 2 },8
+data\crohme\test\images\000437.png,x _ { 1 } = x \cos \theta,x = \frac { 1 } { 2 },6
+data\crohme\test\images\000438.png,\int d ^ { n } x a _ { 2 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000439.png,\sum _ { i } d _ { i } = d,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000440.png,\int x ^ { n } u ( x ) d x,x = \frac { 1 } { 2 },10
+data\crohme\test\images\000441.png,\int \sqrt { g } R ^ { 2 },x = \frac { 1 } { 2 },6
+data\crohme\test\images\000442.png,f ( x ) = x \log | x | - x,x = \frac { 1 } { 2 },10
+data\crohme\test\images\000443.png,\sum _ { a } j _ { a } + 1,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000444.png,\int \sqrt { g } R = 8 \pi,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000445.png,\sin 2 M = 2 \sin M \cos M,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000446.png,a + x b + y b ^ { \prime },x = \frac { 1 } { 2 },8
+data\crohme\test\images\000447.png,a \geq - \frac { 1 } { 4 },x = \frac { 1 } { 2 },4
+data\crohme\test\images\000448.png,f ^ { - 1 } ( z ) = \tan z,x = \frac { 1 } { 2 },10
+data\crohme\test\images\000449.png,\frac { a } { 2 } \cos 2 q,x = \frac { 1 } { 2 },6
+data\crohme\test\images\000450.png,( n + 1 ) \times ( n + 1 ),x = \frac { 1 } { 2 },11
+data\crohme\test\images\000451.png,\int p _ { i } d x _ { i },x = \frac { 1 } { 2 },8
+data\crohme\test\images\000452.png,t = \sum _ { a } t _ { a },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000453.png,x _ { p + 2 } = \cos ( t ),x = \frac { 1 } { 2 },10
+data\crohme\test\images\000454.png,\sum _ { a } x _ { a } = 1,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000455.png,\sum _ { l } x ^ { ( l ) },x = \frac { 1 } { 2 },9
+data\crohme\test\images\000456.png,C = C _ { x y } C _ { y x },x = \frac { 1 } { 2 },9
+data\crohme\test\images\000457.png,\frac { 1 } { \sqrt { N } },x = \frac { 1 } { 2 },6
+data\crohme\test\images\000458.png,C \rightarrow \sqrt { f } C,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000459.png,y \rightarrow \sqrt { n } y,x = \frac { 1 } { 2 },7
+data\crohme\test\images\000460.png,[ 2 ] [ 3 ] = [ 2 ] + [ 4 ],x = \frac { 1 } { 2 },13
+data\crohme\test\images\000461.png,w _ { \infty } ^ { \infty },x = \frac { 1 } { 2 },6
+data\crohme\test\images\000462.png,a - b = ( a + b ) ( a - b ),x = \frac { 1 } { 2 },13
+data\crohme\test\images\000463.png,p _ { y } = p _ { y } ( y ),x = \frac { 1 } { 2 },11
+data\crohme\test\images\000464.png,x y x ^ { - 1 } y ^ { - 1 },x = \frac { 1 } { 2 },8
+data\crohme\test\images\000465.png,- \sqrt { 2 - \sqrt { 2 } },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000466.png,\frac { 1 } { \sqrt { l } },x = \frac { 1 } { 2 },6
+data\crohme\test\images\000467.png,- \sqrt { 2 + \sqrt { 2 } },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000468.png,\sqrt { 3 \pm \sqrt { 3 } },x = \frac { 1 } { 2 },8
+data\crohme\test\images\000469.png,\frac { 1 } { \sqrt { V } },x = \frac { 1 } { 2 },6
+data\crohme\test\images\000470.png,\frac { 1 } { \sqrt { 3 } },x = \frac { 1 } { 2 },6
+data\crohme\test\images\000471.png,x ^ { a + 1 } y ^ { b + 1 },x = \frac { 1 } { 2 },9
+data\crohme\test\images\000472.png,\sqrt { 3 } ( \sqrt { 2 } ),x = \frac { 1 } { 2 },7
+data\crohme\test\images\000473.png,n ( x y ) = n ( x ) n ( y ),x = \frac { 1 } { 2 },12
+data\crohme\test\images\000474.png,a = \sqrt { 2 \cos \gamma },x = \frac { 1 } { 2 },6
+data\crohme\test\images\000475.png,\sqrt { - g } = \sin \theta,x = \frac { 1 } { 2 },8
+data\crohme\test\images\000476.png,- \infty \leq y \leq \infty,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000477.png,3 \times 1 + 3 \times 1 = 6,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000478.png,\frac { 1 } { \sqrt { B } },x = \frac { 1 } { 2 },6
+data\crohme\test\images\000479.png,1 3 x ^ { 2 } + 2 9 x - 1 3,x = \frac { 1 } { 2 },11
+data\crohme\test\images\000480.png,\frac { 1 } { \sqrt { b } },x = \frac { 1 } { 2 },6
+data\crohme\test\images\000481.png,x ^ { 2 M } + x ^ { M - 1 },x = \frac { 1 } { 2 },10
+data\crohme\test\images\000482.png,\sqrt { \frac { 1 } { 3 } },x = \frac { 1 } { 2 },4
+data\crohme\test\images\000483.png,- \frac { 9 9 2 0 } { 9 9 },x = \frac { 1 } { 2 },8
+data\crohme\test\images\000484.png,\int d x ^ { 1 } d y ^ { 1 },x = \frac { 1 } { 2 },8
+data\crohme\test\images\000485.png,\int d ^ { d } x \sqrt { g },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000486.png,\frac { 1 } { 2 \pi } \int F,x = \frac { 1 } { 2 },5
+data\crohme\test\images\000487.png,\int d ^ { p } x \sqrt { g },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000488.png,y = \tan \frac { \mu } { 2 },x = \frac { 1 } { 2 },3
+data\crohme\test\images\000489.png,- 8 . 8 \times 1 0 ^ { + 7 },x = \frac { 1 } { 2 },9
+data\crohme\test\images\000490.png,\int d x ^ { 1 } d x ^ { 2 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000491.png,a ( t _ { i } ( n ) ) \div n,x = \frac { 1 } { 2 },11
+data\crohme\test\images\000492.png,\int d ^ { 3 } x d ^ { 3 } y,x = \frac { 1 } { 2 },9
+data\crohme\test\images\000493.png,1 0 ^ { \sqrt { N \log N } },x = \frac { 1 } { 2 },9
+data\crohme\test\images\000494.png,\int d x _ { 1 } d x _ { 2 },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000495.png,\cos ( \frac { n } { R } X ),x = \frac { 1 } { 2 },6
+data\crohme\test\images\000496.png,n ( n - 1 ) ( n - 2 ) \dots,x = \frac { 1 } { 2 },10
+data\crohme\test\images\000497.png,\sqrt { t } = \sqrt { x - 4 },x = \frac { 1 } { 2 },9
+data\crohme\test\images\000498.png,7 _ { \alpha } 7 _ { \alpha },x = \frac { 1 } { 2 },7
+data\crohme\test\images\000499.png,f ( ( n + 4 ) b ) = f ( n b ),x = \frac { 1 } { 2 },15

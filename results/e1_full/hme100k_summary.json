@@ -1,0 +1,136 @@
+{
+  "n": 500,
+  "cer": 0.7626703264385845,
+  "cer_char": 0.7602600852967909,
+  "exprate": 0.002,
+  "exprate_le1": 0.006,
+  "exprate_le2": 0.022,
+  "bleu4": 8.203061325099526,
+  "latency_ms_per_sample": 47.922782600158826,
+  "params_m": 31.241824,
+  "top_confusions": [
+    {
+      "ref": "}",
+      "pred": "x",
+      "count": 93
+    },
+    {
+      "ref": "2",
+      "pred": "1",
+      "count": 53
+    },
+    {
+      "ref": "^",
+      "pred": "}",
+      "count": 48
+    },
+    {
+      "ref": "^",
+      "pred": "\\frac",
+      "count": 45
+    },
+    {
+      "ref": "_",
+      "pred": "\\frac",
+      "count": 43
+    },
+    {
+      "ref": "3",
+      "pred": "1",
+      "count": 41
+    },
+    {
+      "ref": "3",
+      "pred": "2",
+      "count": 37
+    },
+    {
+      "ref": "0",
+      "pred": "1",
+      "count": 30
+    },
+    {
+      "ref": "0",
+      "pred": "}",
+      "count": 30
+    },
+    {
+      "ref": "5",
+      "pred": "2",
+      "count": 27
+    },
+    {
+      "ref": "\\circ",
+      "pred": "2",
+      "count": 27
+    },
+    {
+      "ref": "4",
+      "pred": "1",
+      "count": 26
+    },
+    {
+      "ref": "4",
+      "pred": "2",
+      "count": 25
+    },
+    {
+      "ref": "=",
+      "pred": "{",
+      "count": 23
+    },
+    {
+      "ref": "+",
+      "pred": "=",
+      "count": 23
+    },
+    {
+      "ref": "-",
+      "pred": "{",
+      "count": 22
+    },
+    {
+      "ref": "-",
+      "pred": "=",
+      "count": 22
+    },
+    {
+      "ref": ")",
+      "pred": "}",
+      "count": 21
+    },
+    {
+      "ref": "y",
+      "pred": "x",
+      "count": 20
+    },
+    {
+      "ref": "5",
+      "pred": "1",
+      "count": 20
+    }
+  ],
+  "similar_symbols": {
+    "\\alpha <-> a": 0,
+    "2 <-> z": 0,
+    "1 <-> l": 0,
+    "x <-> \\times": 1,
+    "0 <-> o": 0,
+    "5 <-> s": 0,
+    "9 <-> g": 0,
+    "\\beta <-> B": 0,
+    "- <-> _": 0,
+    "1 <-> 7": 5,
+    "u <-> v": 0,
+    "c <-> (": 0,
+    "t <-> +": 0,
+    "q <-> 9": 0,
+    "\\gamma <-> y": 0,
+    "\\epsilon <-> E": 0
+  },
+  "peak_vram_mb": 356.45166015625,
+  "run": "e1_full",
+  "dataset": "test",
+  "beam": 5,
+  "ckpt": "runs\\e1_full\\best.pt"
+}

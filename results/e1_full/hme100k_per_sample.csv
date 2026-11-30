@@ -1,0 +1,501 @@
+image,ref,pred,token_errors
+data\hme100k\test\images\000000.png,\frac { 5 } { 1 4 } = \frac { 1 } { x },x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000001.png,- 2 x ^ { 4 } - x ^ { 2 } + 5 = ( - x ^ { 2 } + 1 ) ( x + a ) + b = x ^ { 2 } + a x + 3 x - 3 a - b,x = \frac { 1 } { 2 },43
+data\hme100k\test\images\000002.png,S _ { \Delta D B F } = \frac { 3 } { 8 } S _ { \Delta A B C } = \frac { 3 } { 8 } \times \frac { 1 5 } { 2 } = \frac { 4 5 } { 1 6 },x = \frac { 1 } { 2 },43
+data\hme100k\test\images\000003.png,: x _ { 1 } = - \frac { 3 } { 5 },x = \frac { 1 } { 2 },8
+data\hme100k\test\images\000004.png,7 5 \div ( 7 5 + 2 5 ) = 7 5 \div 1 0 0 = 7 5 \%,x = \frac { 1 } { 2 },19
+data\hme100k\test\images\000005.png,y = 3 . y = - 1,x = \frac { 1 } { 2 },8
+data\hme100k\test\images\000006.png,x _ { 1 } = - 6 x _ { 2 } = 4,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000007.png,2 3 . 5 + \frac { 1 } { 2 } x = 1 3 + x,x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000008.png,\frac { 9 } { 1 0 } \div \frac { 3 } { 5 } = \frac { ( 9 ) } { ( 1 0 ) } \textcircled { \times } \frac { ( 5 ) } { ( 3 ) } = ( \frac { 2 } { 3 } ),x = \frac { 1 } { 2 },46
+data\hme100k\test\images\000009.png,= \frac { ( 7 + 1 8 ) + ( 9 - 1 4 ) i } { 5 } = \frac { 2 5 - 5 i } { 5 } = 5 - i,x = \frac { 1 } { 2 },30
+data\hme100k\test\images\000010.png,\angle C P Q = \angle B = 9 0 ^ { \circ },x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000011.png,a - 4 b = - 1,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000012.png,a \neq \frac { 3 } { 2 },x = \frac { 1 } { 2 },3
+data\hme100k\test\images\000013.png,a \bot b,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000014.png,\frac { O E } { A C } = \frac { O B } { A B },x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000015.png,\frac { \frac { 8 } { 3 } } { 2 \times \frac { 4 } { 9 } } = - \frac { - \frac { 8 } { 3 } } { \frac { 8 } { 9 } } = \frac { 8 } { 3 } \times \frac { 9 } { 8 } = 3,x = \frac { 1 } { 2 },55
+data\hme100k\test\images\000016.png,y = \frac { 7 } { 3 },x = \frac { 1 } { 2 },3
+data\hme100k\test\images\000017.png,( - 1 + 0 ) ^ { 2 } = ( - 1 ) ^ { 2 } = 1,x = \frac { 1 } { 2 },16
+data\hme100k\test\images\000018.png,x _ { 3 } = \frac { - 5 + \sqrt { 4 1 } } { 4 },x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000019.png,b ^ { 2 } \dot { = } a ^ { 2 } + c ^ { 2 } - 2 a c \cdot \cos B,x = \frac { 1 } { 2 },21
+data\hme100k\test\images\000020.png,1 0 \sqrt { 1 0 x - x ^ { 2 } } = 1 4,x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000021.png,5 . 5 - 2 . 5 ) x + 4 8 \times 5 . 5 = 4 8 0,x = \frac { 1 } { 2 },19
+data\hme100k\test\images\000022.png,4 . 5 8 5 > 4 . 6 5 > 4 . 5 6 > 4 . 5 0 6,x = \frac { 1 } { 2 },21
+data\hme100k\test\images\000023.png,\angle D O E = \angle D B E = \angle A E B = 7 5 ^ { \circ },x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000024.png,x = \frac { 1 7 } { 5 },x = \frac { 1 } { 2 },2
+data\hme100k\test\images\000025.png,\frac { 1 } { 3 } \times \frac { 1 } { 4 } = \frac { 1 } { 1 2 } = 1 2 ( c m ),x = \frac { 1 } { 2 },23
+data\hme100k\test\images\000026.png,\frac { 2 x - 6 } { 2 } = 6,x = \frac { 1 } { 2 },8
+data\hme100k\test\images\000027.png,y = \frac { x ( x - 2 ) } { ( x - 1 ) ^ { 2 } },x = \frac { 1 } { 2 },15
+data\hme100k\test\images\000028.png,x _ { 1 } = \frac { 1 } { 9 },x = \frac { 1 } { 2 },5
+data\hme100k\test\images\000029.png,"y _ { 1 } = 0 , y _ { 2 } = \frac { 8 } { 3 } \cdot",x = \frac { 1 } { 2 },16
+data\hme100k\test\images\000030.png,( 2 ) \vert A B \vert = \vert - 1 - 5 \vert = 6,x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000031.png,\frac { 4 x } { 3 } + \frac { 3 } { 2 } > - \frac { x } { 6 },x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000032.png,( \frac { ( 2 \times 4 ) } { 8 } + 1 3 = 2 1 > 2 0 ),x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000033.png,n = \frac { 1 } { 2 } \div \frac { 3 } { 2 },x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000034.png,\frac { 1 } { 2 } \times 3 \times 6 + \frac { 1 } { 2 } \times ( 6 + 8 ) \times 1 1 + \frac { 1 } { 2 } \times 2 \times 6 = 9 4,x = \frac { 1 } { 2 },36
+data\hme100k\test\images\000035.png,x = 2 ( \frac { 5 x - 1 7 } { 4 } ),x = \frac { 1 } { 2 },8
+data\hme100k\test\images\000036.png,P ( x = 0 ) : \frac { C _ { 4 } ^ { 3 } } { C _ { 7 } ^ { 3 } } = \frac { 4 } { 3 5 },x = \frac { 1 } { 2 },32
+data\hme100k\test\images\000037.png,B Q = A B \tan A = 2 0 \tan 6 0 ^ { \circ } = 2 0 \sqrt { 2 },x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000038.png,\frac { 1 } { 3 } \times \frac { 1 } { 3 } = \frac { 1 } { 9 },x = \frac { 1 } { 2 },16
+data\hme100k\test\images\000039.png,1 9 6 . 2 6 \times \frac { 3 } { 4 } = 1 4 7 . 1 9 5 ( m l ),x = \frac { 1 } { 2 },21
+data\hme100k\test\images\000040.png,\sin \angle 3 = \frac { A D } { A C } = \frac { A O } { O C } = \frac { 5 } { 5 \sqrt { 5 } },x = \frac { 1 } { 2 },29
+data\hme100k\test\images\000041.png,5 \frac { 1 } { 2 } - 3 x = a + \frac { 1 } { 4 } x,x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000042.png,\vert \overrightarrow { b } \vert = \sqrt { \vert \overrightarrow { b } \vert ^ { 2 } } = \sqrt { \overrightarrow { b } \cdot \overrightarrow { b } } = \sqrt { x _ { 2 } ^ { 2 } + y _ { 2 } ^ { 2 } },x = \frac { 1 } { 2 },50
+data\hme100k\test\images\000043.png,1 + a ^ { 2 } b ^ { 2 } - a ^ { 2 } - b ^ { 2 } > 0,x = \frac { 1 } { 2 },21
+data\hme100k\test\images\000044.png,x = \frac { 2 2 5 } { 2 } \times \frac { 1 0 } { 1 2 },x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000045.png,S _ { \Delta A O V } = \frac { 1 } { 2 } \times 4 \times 6 = 1 2,x = \frac { 1 } { 2 },15
+data\hme100k\test\images\000046.png,A H = 3 k B H = 4 k,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000047.png,\frac { x ^ { 2 } } { 4 } + \frac { y ^ { 2 } } { 2 } = 1 ( \vert x \vert \neq 2 ),x = \frac { 1 } { 2 },25
+data\hme100k\test\images\000048.png,\frac { 2 x } { 3 } = \frac { 4 x - 8 } { 9 } - 5,x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000049.png,x = - \frac { 6 4 } { 3 },x = \frac { 1 } { 2 },4
+data\hme100k\test\images\000050.png,( x + 1 ) ^ { 2 } - 4 = ( x + 1 ) ( x - 1 ),x = \frac { 1 } { 2 },19
+data\hme100k\test\images\000051.png,x ^ { 2 } + a x ^ { 2 } + a ^ { 2 } x - a x ^ { 2 } - a ^ { 2 } x - a,x = \frac { 1 } { 2 },29
+data\hme100k\test\images\000052.png,3 6 0 0 0 c m ^ { 3 } = 3 6 d m ^ { 3 },x = \frac { 1 } { 2 },16
+data\hme100k\test\images\000053.png,x - y = - \frac { 1 1 } { 1 2 },x = \frac { 1 } { 2 },5
+data\hme100k\test\images\000054.png,0 . 5 < 0 . 5 0 1 < 0 . 5 1 < 0 . 5 1 1,x = \frac { 1 } { 2 },19
+data\hme100k\test\images\000055.png,\frac { 8 } { 8 } - \frac { 7 } { 8 } = \frac { 1 } { 8 },x = \frac { 1 } { 2 },16
+data\hme100k\test\images\000056.png,\frac { 2 8 } { 4 2 } = \frac { 1 4 \times 2 } { 1 4 \times 3 } = \frac { 2 } { 3 },x = \frac { 1 } { 2 },23
+data\hme100k\test\images\000057.png,"9 x - 5 , 2 = 2 1 . 8",x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000058.png,W = ( 1 2 0 - a ) m + 1 0 0 ( 3 0 0 - m ),x = \frac { 1 } { 2 },19
+data\hme100k\test\images\000059.png,x _ { 1 } = \sqrt { 2 } x _ { 2 } = - \sqrt { 2 },x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000060.png,\therefore F 1 8 0,x = \frac { 1 } { 2 },8
+data\hme100k\test\images\000061.png,1 0 0 = 2 0 0 k + b,x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000062.png,x _ { 3 } = \frac { 1 } { 4 },x = \frac { 1 } { 2 },5
+data\hme100k\test\images\000063.png,\frac { 1 } { 5 } \times 1 0 0 0 = 2 0 0 ( g ),x = \frac { 1 } { 2 },15
+data\hme100k\test\images\000064.png,\angle A E D = \angle D A E = \frac { 1 } { 2 } ( 1 8 0 ^ { \circ } -,x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000065.png,\frac { x ^ { 2 } + 1 } { x + 1 } - \frac { 2 } { x + 1 },x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000066.png,3 0 - 3 = 2 7 ( c m ),x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000067.png,3 y - 2 = 9 - 6 \sqrt { y + 3 } + y + 3,x = \frac { 1 } { 2 },15
+data\hme100k\test\images\000068.png,3 . 1 4 \times 5 \times 8 = 1 2 5 . 6 ( m ^ { 2 } ),x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000069.png,v = \frac { 2 } { 3 },x = \frac { 1 } { 2 },3
+data\hme100k\test\images\000070.png,F e + H _ { 2 } S O 4 = F e _ { 5 } S O _ { 4 } + H 2 \uparrow,x = \frac { 1 } { 2 },23
+data\hme100k\test\images\000071.png,\angle 2 + \angle 3 = \angle E B F = 9 0 ^ { \circ },x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000072.png,5 \times 3 \times 4 = 6 0 ( d m ) ^ { 3 },x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000073.png,a m + b n > a n + b m > 0,x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000074.png,2 x = 8,x = \frac { 1 } { 2 },8
+data\hme100k\test\images\000075.png,x = \frac { 5 } { 8 },x = \frac { 1 } { 2 },2
+data\hme100k\test\images\000076.png,\frac { 1 } { 4 } \div \frac { 3 } { 2 } = \frac { 1 } { 6 },x = \frac { 1 } { 2 },16
+data\hme100k\test\images\000077.png,3 x _ { ( g ) } + y _ { ( g ) } \rightleftharpoons 2 z ( g ),x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000078.png,x + 1 = \pm \frac { 4 } { 5 },x = \frac { 1 } { 2 },5
+data\hme100k\test\images\000079.png,\frac { 2 x } { x - 2 } = \frac { 2 - x } { 2 - x } - \frac { 1 } { 2 - x },x = \frac { 1 } { 2 },23
+data\hme100k\test\images\000080.png,4 . 5 0 6 < 4 . 5 6 < 4 . 5 6 < 4 . 5 6 5 < 5 . 6 5,x = \frac { 1 } { 2 },26
+data\hme100k\test\images\000081.png,- 1 0 - \frac { 1 } { 5 },x = \frac { 1 } { 2 },5
+data\hme100k\test\images\000082.png,\frac { 1 } { 2 } x = \frac { 2 } { 3 } \times 6,x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000083.png,1 0 a + 1 5 0 - 1 5 a \geq,x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000084.png,B D ^ { 2 } - A B ^ { 2 } - A D ^ { 2 },x = \frac { 1 } { 2 },15
+data\hme100k\test\images\000085.png,( 1 ) a ^ { x } _ { 2 } = a _ { 1 } + ( 2 - 1 ) d,x = \frac { 1 } { 2 },19
+data\hme100k\test\images\000086.png,2 ^ { 2 } + b ^ { 2 } = a ^ { 2 } + b ^ { 2 },x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000087.png,2 N a O H + C u S O _ { 4 } = C u ( O H ) _ { 2 } \downarrow + N a _ { 2 } S O _ { 4 },x = \frac { 1 } { 2 },33
+data\hme100k\test\images\000088.png,\frac { x } { 3 } + \frac { a + x } { 2 } = 1,x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000089.png,"a = - 7 - ( 2 , s )",x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000090.png,\angle B O C = 1 2 0 ^ { \circ },x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000091.png,a _ { 2 } = 3 b _ { 2 } = 6,x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000092.png,1 5 0 0 \times \frac { 1 } { 5 } = \frac { 1 5 0 0 \times 1 } { 5 } = \frac { 1 5 0 0 } { 5 } = \frac { 3 0 0 } { 5 } =,x = \frac { 1 } { 2 },40
+data\hme100k\test\images\000093.png,\frac { 1 } { 2 c } + \frac { 1 } { 2 a } \geq \frac { 2 } { c + a },x = \frac { 1 } { 2 },20
+data\hme100k\test\images\000094.png,l = R + R \sin 3 0 ^ { \circ },x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000095.png,x - 5 - 2 x + 7 - 4 \sqrt { 2 x - 7 } - 4 = 0,x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000096.png,a n c = 0,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000097.png,"k > 0 E ( - \infty , - \frac { 1 } { k } ) \downarrow ( - \frac { 1 } { k } , - \infty ) \uparrow",x = \frac { 1 } { 2 },26
+data\hme100k\test\images\000098.png,x = \frac { B E } { A B } = \frac { 1 } { 4 },x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000099.png,2 c m : 6 0 0 m = 2 c m : 6 0 0 0 0 c m = 1 : 3 0 0 0 0,x = \frac { 1 } { 2 },26
+data\hme100k\test\images\000100.png,\frac { m ^ { 2 } + 4 } { m ^ { 2 } - 1 },x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000101.png,+ a _ { 6 } + ( a _ { 3 } + a _ { 8 } ) = 5 + 5 + 5 + 5 + 5 = 2 5,x = \frac { 1 } { 2 },29
+data\hme100k\test\images\000102.png,"x _ { 1 } = n + 2 , x _ { 2 } = 2 ( n + 1 )",x = \frac { 1 } { 2 },16
+data\hme100k\test\images\000103.png,"- x = m + 1 , y = - m - 3",x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000104.png,\frac { 4 \times 1 2 } { 4 8 } + \frac { ( 8 - 4 ) } { 4 } \times 3 = 6 0,x = \frac { 1 } { 2 },23
+data\hme100k\test\images\000105.png,\frac { 3 } { 2 } = \frac { 2 } { x },x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000106.png,x = \frac { 2 4 } { 5 },x = \frac { 1 } { 2 },3
+data\hme100k\test\images\000107.png,x = \frac { 2 4 } { 5 },x = \frac { 1 } { 2 },3
+data\hme100k\test\images\000108.png,2 L i O H + C O _ { 2 } = L i _ { 2 } C O _ { 3 } + H _ { 2 } O,x = \frac { 1 } { 2 },26
+data\hme100k\test\images\000109.png,\therefore D P = \frac { - 3 + \sqrt { 6 9 } } { 2 },x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000110.png,\sin \alpha x = \alpha,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000111.png,3 x - \frac { 3 } { 4 } = \frac { 1 } { 4 },x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000112.png,\frac { 2 7 } { 2 } - 6 + 3 \sqrt { 3 } + \frac { 9 } { 2 },x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000113.png,y ( 2 y + x ) = 0 \cdot \therefore y,x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000114.png,1 0 0 y \times 2 \times 2 = 1 0 0 x \times 1 \times 1,x = \frac { 1 } { 2 },16
+data\hme100k\test\images\000115.png,y = \frac { 3 } { 2 },x = \frac { 1 } { 2 },2
+data\hme100k\test\images\000116.png,k \geq 0 . k \geq \sqrt { 2 },x = \frac { 1 } { 2 },7
+data\hme100k\test\images\000117.png,A D \bot B C,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000118.png,2 t - \frac { 2 5 } { 2 4 } ),x = \frac { 1 } { 2 },7
+data\hme100k\test\images\000119.png,I _ { 1 } : I _ { 2 } = 3 : 1,x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000120.png,\cdot E G = \frac { 1 } { 2 },x = \frac { 1 } { 2 },3
+data\hme100k\test\images\000121.png,F e + H _ { 2 } S O _ { 4 } = F e S O _ { 4 } + H _ { 2 } \uparrow,x = \frac { 1 } { 2 },24
+data\hme100k\test\images\000122.png,x = \frac { 3 } { 4 },x = \frac { 1 } { 2 },2
+data\hme100k\test\images\000123.png,( y - 2 ) ( y + 1 ) = 0,x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000124.png,4 - 2 h = \sqrt { h ^ { 2 } + r ^ { 2 } } . \textcircled { 1 },x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000125.png,\sqrt { x + 4 5 } - 2 x + 1 = 0,x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000126.png,\frac { 1 } { 4 } x + \frac { 3 } { 1 0 } y = 1,x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000127.png,x = \frac { 3 } { 8 },x = \frac { 1 } { 2 },2
+data\hme100k\test\images\000128.png,( 8 9 9 9 ) < ( 9 0 0 1 ) < ( 9 8 9 9 ) < ( 9 9 9 9 ),x = \frac { 1 } { 2 },26
+data\hme100k\test\images\000129.png,\angle P F E = 1 8 0 ^ { \circ } - \angle 1 - 9 0 ^ { \circ },x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000130.png,S _ { \Delta } A F C = \frac { 1 } { 2 } A F \cdot B C = 1 0,x = \frac { 1 } { 2 },16
+data\hme100k\test\images\000131.png,6 0 \times \frac { 3 } { 4 } = \frac { 6 0 \times 3 } { 4 } = \frac { 1 8 0 } { 4 } = 4 5,x = \frac { 1 } { 2 },27
+data\hme100k\test\images\000132.png,1 4 0 ^ { \circ } - 5 m + 5 m - 5 0 ^ { \circ } = 9 0,x = \frac { 1 } { 2 },19
+data\hme100k\test\images\000133.png,x > - \frac { 5 } { 2 },x = \frac { 1 } { 2 },3
+data\hme100k\test\images\000134.png,\frac { x + 2 } { 3 } = 1,x = \frac { 1 } { 2 },8
+data\hme100k\test\images\000135.png,E H = \sqrt { x ^ { 2 } - x ^ { 2 } + 5 x - \frac { 2 5 } { 4 } } =,x = \frac { 1 } { 2 },24
+data\hme100k\test\images\000136.png,I = \frac { Q } { t } = \frac { 2 } { 4 } = 0 . 5,x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000137.png,\angle A O F = \angle 3 = 4 0 ^ { \circ },x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000138.png,( 4 2 \div 2 ) + 2 = 2 3 ( m ),x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000139.png,2 N a O H + C O _ { 2 } = O N a _ { 2 } C O _ { 3 } + H _ { 2 } O,x = \frac { 1 } { 2 },27
+data\hme100k\test\images\000140.png,n ( n + 2 ) + 1 = ( n + 1 ) ^ { 2 },x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000141.png,\angle P A C = \frac { 1 } { 2 } \angle B A C = 4 8,x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000142.png,\angle B O D + \angle C O D = 6 0 ^ { \circ } + 3 0 ^ { \circ } = 9 0 ^ { \circ },x = \frac { 1 } { 2 },25
+data\hme100k\test\images\000143.png,x = \frac { 1 0 8 } { 1 3 },x = \frac { 1 } { 2 },4
+data\hme100k\test\images\000144.png,x = 3 . 5,x = \frac { 1 } { 2 },7
+data\hme100k\test\images\000145.png,3 0 h = 2 7 \Delta h - 8 \Delta h,x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000146.png,3 a _ { 1 } + 9 d = 1 0,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000147.png,1 \sim 5 : B B D C B,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000148.png,\angle B = \angle C ^ { \prime },x = \frac { 1 } { 2 },7
+data\hme100k\test\images\000149.png,d = \sqrt { a ^ { 2 } - 1 - \frac { a ^ { 2 } - 1 } { 4 } } = \frac { \vert a ^ { 2 } - 1 \vert } { \sqrt { a - 1 } },x = \frac { 1 } { 2 },39
+data\hme100k\test\images\000150.png,"B D = D M , D H \bot B M",x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000151.png,( y + 1 ) ^ { 2 } + ( y + 1 ) y + y ^ { 2 } = 1,x = \frac { 1 } { 2 },19
+data\hme100k\test\images\000152.png,\frac { 1 } { 3 } + 1 1 y = 1 0 y - 7,x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000153.png,\sqrt { 1 3 ^ { 3 } - 5 ^ { 2 } } - \sqrt { ( \sqrt { 2 } - 1 ) ^ { 2 } },x = \frac { 1 } { 2 },26
+data\hme100k\test\images\000154.png,\frac { 6 + a - 5 } { 5 } = \frac { 1 0 } { 6 },x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000155.png,x = \frac { 6 4 0 } { 3 },x = \frac { 1 } { 2 },4
+data\hme100k\test\images\000156.png,\frac { 1 7 } { 2 0 } > \frac { 1 6 } { 2 0 },x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000157.png,= s h = 1 . 0 \times 1 0 ^ { - 3 } m ^ { 2 } \times 0 . 2 m = 2 \times 1 0 ^ { - 4 } m ^ { 3 },x = \frac { 1 } { 2 },34
+data\hme100k\test\images\000158.png,4 x ^ { 2 } - y ^ { 2 } = 4,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000159.png,I = \frac { U } { R } = \frac { 1 2 V } { 3 0 \Omega } = 0 . 4 A,x = \frac { 1 } { 2 },19
+data\hme100k\test\images\000160.png,\frac { 7 } { + 7 + 3 } \times 3 6 0 ^ { \circ } = 2 6 0 ^ { \circ },x = \frac { 1 } { 2 },21
+data\hme100k\test\images\000161.png,0 . 5 < 0 . 5 0 1 < 0 . 5 1 < 0 . 5 1 1,x = \frac { 1 } { 2 },19
+data\hme100k\test\images\000162.png,\angle O B A = \angle A B C = 6 0,x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000163.png,6 0 \times 6 0 \times 1 0 = 3 6 0 0 0 ( c m ^ { 2 } ),x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000164.png,x ^ { 2 } + ( 2 x - 1 ) ^ { 2 } + 3 ( 2 x - 1 ) + x + 1 = 0,x = \frac { 1 } { 2 },25
+data\hme100k\test\images\000165.png,F _ { 1 } = 1 0 0 0 N,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000166.png,\frac { 3 . 6 } { 4 . 5 } = \frac { 4 } { x },x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000167.png,\angle 1 = 1 8 0 ^ { \circ } - \angle B A E = 1 8 0 ^ { \circ } - 4 6 ^ { \circ },x = \frac { 1 } { 2 },24
+data\hme100k\test\images\000168.png,x = \frac { 1 } { 3 },x = \frac { 1 } { 2 },1
+data\hme100k\test\images\000169.png,a = \frac { 9 5 } { 8 6 1 },x = \frac { 1 } { 2 },6
+data\hme100k\test\images\000170.png,2 4 0 \times 3 = 7 2 0 2 4 0 \times 4 = 9 6 0,x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000171.png,( x - ) ( 3 x + 2 ) - 3 x ( x + 3 ) + 1 0 x,x = \frac { 1 } { 2 },20
+data\hme100k\test\images\000172.png,\frac { 1 } { 6 } < \frac { 4 } { 9 },x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000173.png,y = \pm \frac { \sqrt { b ^ { 2 } + 1 } } { b ^ { 2 } + 1 },x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000174.png,\frac { 2 } { 2 } - \frac { 6 } { 2 } + 2 = 1 - 3 + 2 = 0,x = \frac { 1 } { 2 },19
+data\hme100k\test\images\000175.png,Z n + H _ { 2 } S O _ { 4 } = Z n S O _ { 4 } + H _ { 2 } \uparrow,x = \frac { 1 } { 2 },24
+data\hme100k\test\images\000176.png,x = - \frac { 5 } { 1 8 },x = \frac { 1 } { 2 },4
+data\hme100k\test\images\000177.png,. a _ { 1 } = - \frac { 1 } { 4 },x = \frac { 1 } { 2 },8
+data\hme100k\test\images\000178.png,x _ { 2 } = \frac { 3 \sqrt { 6 } } { 4 },x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000179.png,\frac { 5 } { 1 4 } - \frac { 1 } { 6 } = \frac { 2 } { 2 1 },x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000180.png,\frac { 1 6 } { 3 } x = \frac { 3 2 } { 3 5 },x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000181.png,2 N O + O _ { 2 } \rightarrow 2 N O _ { 2 },x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000182.png,0 . 6 6 > 0 . 6 4 > 0 . 6 0 6 > 0 . 6 0 4,x = \frac { 1 } { 2 },21
+data\hme100k\test\images\000183.png,\rho _ { N A } : y = \frac { 3 } { 2 } x - 1 2,x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000184.png,x + y - \sqrt { x + y } = 2,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000185.png,\frac { 1 } { 2 } ( 3 0 \% x - 4 ) = 2 0 \%,x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000186.png,\cos \beta = \frac { 3 } { 2 } \cos \alpha,x = \frac { 1 } { 2 },5
+data\hme100k\test\images\000187.png,C Q = B C - B Q = 6 0 - 2 0 \sqrt { 3 } ( m,x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000188.png,5 0 0 \approx 4 8 0,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000189.png,3 - 1 - 2 \times \frac { 1 } { 2 } = 3 - 1 - 1 = 1,x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000190.png,N a _ { 2 } C O _ { 3 } + H _ { 2 } S O _ { 4 },x = \frac { 1 } { 2 },19
+data\hme100k\test\images\000191.png,( x - 1 ) ( 3 a x ^ { 2 } - 3 a x - 1 ) \geq 0,x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000192.png,\frac { 2 n } { 2 n + 1 } = \frac { 1 7 } { 3 5 },x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000193.png,2 \sin ( A - \frac { \pi } { 6 } ) = 1,x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000194.png,y _ { 1 } = - \frac { 3 } { 2 },x = \frac { 1 } { 2 },7
+data\hme100k\test\images\000195.png,( t ^ { 2 } - \sqrt { 2 } ) ( t ^ { 2 } + \sqrt { 2 } t + 1 ) = 0,x = \frac { 1 } { 2 },24
+data\hme100k\test\images\000196.png,\angle A D C = 1 8 0 ^ { \circ } - 6 0 ^ { \circ } = 1 2 0 ^ { \circ },x = \frac { 1 } { 2 },21
+data\hme100k\test\images\000197.png,\frac { x } { x - 3 } - 2 m = \frac { 3 m - 1 } { x - 3 },x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000198.png,\angle B O S + \angle S = 1 8 0 ^ { \circ },x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000199.png,. ( - 4 ) + 7 + ( - 9 ) + 8 + 6 + ( - 4 ) + ( - 3 ) = 1 k m,x = \frac { 1 } { 2 },30
+data\hme100k\test\images\000200.png,\frac { 1 } { \sqrt { 2 } - 1 + 1 } = \frac { 1 } { \sqrt { 2 } } = \frac { \sqrt { 2 } } { 2 },x = \frac { 1 } { 2 },28
+data\hme100k\test\images\000201.png,2 8 0 \div 5 0 = 6 \dots 3 0,x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000202.png,x - a ^ { 5 } = - \frac { 1 } { b \sqrt { 1 0 } },x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000203.png,\frac { 1 } { a + b } = - \frac { 1 } { 2 - 1 } = 1,x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000204.png,\cos \angle A B C = \frac { 5 } { 1 3 } = \frac { B D } { A B },x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000205.png,x - \frac { x - 1 } { 4 } = 2 \times \frac { x - 2 } { 3 },x = \frac { 1 } { 2 },15
+data\hme100k\test\images\000206.png,\frac { 1 1 7 } { 4 9 } = \frac { y } { 8 . 8 y },x = \frac { 1 } { 2 },15
+data\hme100k\test\images\000207.png,\frac { 5 } { 6 } \times \frac { 6 } { 5 } \textcircled { = } \frac { 3 } { 7 } \times \frac { 7 } { 3 },x = \frac { 1 } { 2 },28
+data\hme100k\test\images\000208.png,y = \frac { 1 } { 3 } x ^ { 2 } + b x + c,x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000209.png,6 x - 1 0 - 7 x - 6 x + 2 x + 2 = 3 x - 6,x = \frac { 1 } { 2 },19
+data\hme100k\test\images\000210.png,\frac { 1 } { 2 } x - 1 1 1 + x = 8 3 4,x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000211.png,6 2 9 \div 1 3 = 4 8 \dots 5,x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000212.png,\frac { 1 } { 3 } [ \frac { 1 } { 4 } ( \frac { 1 } { 5 } x - 2 ) - 8 ] = - 4,x = \frac { 1 } { 2 },27
+data\hme100k\test\images\000213.png,3 . 1 4 \times 4 0 = 1 2 5 . 6 ( c m ^ { 2 } ),x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000214.png,a \geq - \frac { 1 } { 5 },x = \frac { 1 } { 2 },4
+data\hme100k\test\images\000215.png,v = \frac { m } { \rho } = \frac { 1 0 2 7 k g } { 7 . 9 g / c m ^ { 3 } } = 1 3 0 0 0 0 c m ^ { 3 },x = \frac { 1 } { 2 },38
+data\hme100k\test\images\000216.png,8 0 \% x + 1 5 0 = 5 0 0 \times 6 0 \% + 3 0 \%,x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000217.png,"x _ { 1 } = \sqrt { 5 } + 1 , x _ { 2 } = 1 - \sqrt { 5 }",x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000218.png,D E + E C = D C = 3 . 5 c m,x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000219.png,"1 = - 1 , x _ { 2 } = \frac { 5 \cdot } { 3 }",x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000220.png,\therefore B E = D F = y,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000221.png,\frac { 1 0 6 } { x } = \frac { \cdot 1 0 0 } { 2 0 3 } = \frac { 1 1 7 } { y },x = \frac { 1 } { 2 },23
+data\hme100k\test\images\000222.png,1 5 \times 4 = 6 0 ( k g ),x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000223.png,8 ( 7 x - 1 ) - 1 2 ( 5 x + 1 ) = 4 8 - 6 ( 3 x + 2 ),x = \frac { 1 } { 2 },24
+data\hme100k\test\images\000224.png,\cdot \angle B = ^ { \prime } \angle C = \frac { 1 8 0 ^ { \circ } - \angle B A C } { 2 } = \frac { 8 0 ^ { \circ } } { 2 } = 4 0 ^ { \circ },x = \frac { 1 } { 2 },41
+data\hme100k\test\images\000225.png,C D = 4 \sqrt { 5 },x = \frac { 1 } { 2 },7
+data\hme100k\test\images\000226.png,N a O H + H _ { 2 } O + C l _ { 1 } = Z N a C l + H C l O,x = \frac { 1 } { 2 },25
+data\hme100k\test\images\000227.png,\frac { 3 6 } { 4 } = \frac { x } { 2 9 },x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000228.png,\sin ( - \frac { 8 7 } { 4 } \pi ) = s i,x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000229.png,1 6 \times 6 = 9 6 c m ^ { 2 },x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000230.png,y = \frac { 9 } { 5 },x = \frac { 1 } { 2 },3
+data\hme100k\test\images\000231.png,7 5 0 + 1 5 0 ( x - 1 ) = \frac { 3 0 0 x } { 2 } + \frac { 1 0 0 x } { 2 },x = \frac { 1 } { 2 },25
+data\hme100k\test\images\000232.png,\frac { 7 } { 8 } = \frac { 4 2 } { 4 8 },x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000233.png,\frac { 1 2 } { 1 6 } = \frac { 9 } { 1 2 } 、 \frac { 4 } { 1 2 } > \frac { 5 } { 2 0 },x = \frac { 1 } { 2 },28
+data\hme100k\test\images\000234.png,\frac { B D } { C P } = 1,x = \frac { 1 } { 2 },8
+data\hme100k\test\images\000235.png,5 x = \frac { 1 } { 2 } x + 3,x = \frac { 1 } { 2 },4
+data\hme100k\test\images\000236.png,C O _ { 2 } + C a ( O H ) _ { 2 } = C a C O _ { 3 } \downarrow + H _ { 2 } O,x = \frac { 1 } { 2 },28
+data\hme100k\test\images\000237.png,x = \frac { 1 6 } { 4 },x = \frac { 1 } { 2 },2
+data\hme100k\test\images\000238.png,x + 3 x = 2 + 1 - 1,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000239.png,P = e g h = 1 \times 1 0 ^ { 3 } k g / m ^ { 3 } \times 0 . 1 m \times 9 . 8 N / k g = 9 8 0 P a,x = \frac { 1 } { 2 },36
+data\hme100k\test\images\000240.png,\frac { O E } { O B } = \frac { O F } { O C },x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000241.png,"x ^ { 2 } + x + 1 = ( x + \frac { 1 } { 2 } ) ^ { 2 } + \frac { 3 } { 4 } \in [ - 1 , 1 ]",x = \frac { 1 } { 2 },31
+data\hme100k\test\images\000242.png,\sin ( \frac { \pi } { 6 } + x ) = \frac { 1 } { 2 },x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000243.png,\frac { 6 } { x + 1 } = \frac { x - 8 } { 3 } + 2,x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000244.png,\angle A C D + \angle B A C = 1 8 0 ^ { \circ },x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000245.png,x + 8 2 \times 6 . 2 + 6 8 \times 6 . 2 = 1 2 6 2,x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000246.png,2 . 4 \times ( 1 0 - 3 ) + 3 . 6 ( x - 1 0 ) + 1 2 = 3 2 . 4,x = \frac { 1 } { 2 },25
+data\hme100k\test\images\000247.png,x - 4 y + 5 = 0,x = \frac { 1 } { 2 },8
+data\hme100k\test\images\000248.png,y = - \frac { 2 } { 5 },x = \frac { 1 } { 2 },4
+data\hme100k\test\images\000249.png,\frac { 4 } { 5 } S _ { A B C D } = 2 ( S _ { D B _ { 1 } C _ { 1 } } + S _ { B _ { 1 } C D _ { 2 } } + S _ { D _ { 2 } B A _ { 4 } } + S _ { C _ { 1 } A A _ { 4 } },x = \frac { 1 } { 2 },74
+data\hme100k\test\images\000250.png,N a O H + K N O _ { 3 } = N a N O _ { 3 } + K O H,x = \frac { 1 } { 2 },21
+data\hme100k\test\images\000251.png,B D = O D = \frac { 1 } { 2 } B C,x = \frac { 1 } { 2 },7
+data\hme100k\test\images\000252.png,C a ( O H ) _ { 2 } + k _ { 2 } C O _ { 3 } = C a C O _ { 3 } \downarrow + 2 k O H,x = \frac { 1 } { 2 },32
+data\hme100k\test\images\000253.png,1 7 6 + 1 2 0 - 2 6 . 5 = 2 6 9 . 2 ( m ^ { 2 } ),x = \frac { 1 } { 2 },21
+data\hme100k\test\images\000254.png,\frac { D E } { O D } = \frac { B D } { D E },x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000255.png,\pm \sqrt { ( - 6 ) ^ { 2 } } = \pm 6,x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000256.png,D E ^ { 2 } = D O \cdot D B,x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000257.png,2 x + y = 3 x + 6 y = 0,x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000258.png,( 1 4 0 0 ) \times ( 1 0 0 ) \times ( 3 5 0 ) \times ( 2 5 ) = ( 1 8 7 5 ),x = \frac { 1 } { 2 },28
+data\hme100k\test\images\000259.png,\angle B A G = \frac { 1 } { 2 } \angle B A C = 9 0 ^ { \circ } - 2 \alpha,x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000260.png,. O A = \sqrt { 1 ^ { 2 } + 4 ^ { 2 } } = \sqrt { 1 7 },x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000261.png,( 2 n + 1 ) b _ { n + 1 } - b _ { n + 1 } = n b _ { n },x = \frac { 1 } { 2 },23
+data\hme100k\test\images\000262.png,2 1 \times 2 1 = 4 6 1,x = \frac { 1 } { 2 },8
+data\hme100k\test\images\000263.png,k = \frac { 1 9 } { 2 7 },x = \frac { 1 } { 2 },3
+data\hme100k\test\images\000264.png,\cdot \frac { D C } { A O } = \frac { A D } { B O } = \frac { A C } { A B } = \frac { 1 } { 2 },x = \frac { 1 } { 2 },30
+data\hme100k\test\images\000265.png,V = \frac { F + ( n + \frac { 3 } { 4 } ) } { M } = W R,x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000266.png,"x = ( 5 0 + k _ { 1 } \times 5 0 ) c m ( k _ { 1 } = 1 , 2 , 3 \dots )",x = \frac { 1 } { 2 },24
+data\hme100k\test\images\000267.png,1 4 、 - \frac { 4 } { 3 },x = \frac { 1 } { 2 },6
+data\hme100k\test\images\000268.png,\beta + \alpha = 2 k \pi + \frac { \pi } { 2 } ( k \in z ),x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000269.png,x _ { 1 } = - 5 x _ { 2 } = 2,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000270.png,x _ { 1 } = 0 x _ { 2 } = 2,x = \frac { 1 } { 2 },8
+data\hme100k\test\images\000271.png,( a + 1 ) ^ { 2 } + ( a - 1 ) ^ { 2 } = 3 4,x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000272.png,\sqrt { 5 x - 4 } = - x + 2,x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000273.png,x _ { 2 } = - 1,x = \frac { 1 } { 2 },6
+data\hme100k\test\images\000274.png,1 \div 2 = \frac { 1 } { 2 } ( k g ),x = \frac { 1 } { 2 },7
+data\hme100k\test\images\000275.png,- q _ { 1 } B V _ { 1 } = m \frac { V _ { 1 } ^ { 2 } } { R },x = \frac { 1 } { 2 },21
+data\hme100k\test\images\000276.png,x ^ { . } + \frac { \sqrt { 6 } } { 4 } = - \frac { 3 } { 4 } \sqrt { 6 },x = \frac { 1 } { 2 },22
+data\hme100k\test\images\000277.png,s x = 5,x = \frac { 1 } { 2 },8
+data\hme100k\test\images\000278.png,\angle A H C = 9 0 ^ { \circ },x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000279.png,x = 2 \frac { 2 } { 3 },x = \frac { 1 } { 2 },3
+data\hme100k\test\images\000280.png,\frac { 3 0 + 2 7 + 4 3 } { 5 7 } = 1 0 0,x = \frac { 1 } { 2 },16
+data\hme100k\test\images\000281.png,2 x - 2 5 = \frac { x + 1 2 } { 4 } 2 x - x = 2 8 \times 4,x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000282.png,\frac { 1 } { 3 } S _ { \Delta } A B O = 2 4 \times \frac { 1 } { 3 } = 8 = S _ { \Delta } A B P,x = \frac { 1 } { 2 },30
+data\hme100k\test\images\000283.png,a = \frac { 2 } { 5 },x = \frac { 1 } { 2 },3
+data\hme100k\test\images\000284.png,9 x + G = 3 x + G,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000285.png,( x - 2 b ) ( y - 2 a ) = x y - 2 a x - 2 b y + 4 a b,x = \frac { 1 } { 2 },24
+data\hme100k\test\images\000286.png,( x _ { 0 } - m ) y = y _ { 0 } ( x - m ),x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000287.png,x > 2 x < - 2,x = \frac { 1 } { 2 },7
+data\hme100k\test\images\000288.png,x = \frac { 1 } { 6 } \div \frac { 3 } { 1 0 },x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000289.png,\sin C = \frac { A B } { A C } = \frac { C } { 2 R },x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000290.png,"\angle A = 6 0 ^ { \circ } , \frac { \cos B } { \sin C } \overrightarrow { A B }",x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000291.png,"( 2 ) \because a = \frac { 1 } { 3 } , c = \frac { \sqrt { 2 } } { 3 }",x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000292.png,x _ { 2 } = \frac { 1 } { - 4 },x = \frac { 1 } { 2 },6
+data\hme100k\test\images\000293.png,S _ { a } = S = 1 0 m,x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000294.png,\frac { 4 } { B D } = \frac { 8 } { 1 2 },x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000295.png,y _ { 2 } = - \frac { 2 \sqrt { 7 } } { 7 },x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000296.png,\Delta = b ^ { 2 } - 4 a c \div ( - 1 ) ^ { 2 } - 4 \times 1 \times 2 = - 7 < 0,x = \frac { 1 } { 2 },25
+data\hme100k\test\images\000297.png,x _ { 1 } = 1 + \sqrt { 3 },x = \frac { 1 } { 2 },7
+data\hme100k\test\images\000298.png,\angle 2 = 6 0 ^ { \circ } 3 0 ^ { \circ } \because \angle A B C = 9 0 ^ { \circ },x = \frac { 1 } { 2 },22
+data\hme100k\test\images\000299.png,1 \div 9 = \frac { 1 } { 9 },x = \frac { 1 } { 2 },4
+data\hme100k\test\images\000300.png,\frac { 2 x - 1 } { 3 } = \frac { 3 } { 4 } x - 5,x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000301.png,\frac { 1 } { 2 } ( x - t ) ( x - t + 4 ) = 0,x = \frac { 1 } { 2 },16
+data\hme100k\test\images\000302.png,4 x ^ { 4 } - 5 x ^ { 2 } - 4 = 0,x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000303.png,A B ^ { 2 } - A D ^ { 2 } = D B,x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000304.png,1 5 - 5 = 1 0 ^ { \circ } C,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000305.png,\frac { 1 } { 2 } [ x - ( k \times 2 2 - 1 ) ] = \frac { 2 } { 3 } ( 2 2 - x ),x = \frac { 1 } { 2 },26
+data\hme100k\test\images\000306.png,P 2 = U _ { 2 } I = 2 . 5 v \times \frac { 1 . 6 5 w } { U R } = \frac { 2 . 5 V \times 1 . 6 5 W } { u _ { 2 } - 2 . 5 V },x = \frac { 1 } { 2 },45
+data\hme100k\test\images\000307.png,\frac { 4 } { 5 } x = \frac { 4 } { 5 } + \frac { 2 5 } { 5 . },x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000308.png,\angle D O H = 9 0 ^ { \circ },x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000309.png,W _ { 1 } = V _ { 1 } I _ { 1 } t = V I _ { 1 } t = 6 v \times 0 . 6 A \times 1 0 s = 3 6 J,x = \frac { 1 } { 2 },35
+data\hme100k\test\images\000310.png,4 x + 2 x - 2 = 4,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000311.png,m g = G \frac { M m } { R ^ { 2 } },x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000312.png,4 . 5 0 6 < 4 . 5 6 < 4 . 5 6 5 < 5 . 6 5,x = \frac { 1 } { 2 },21
+data\hme100k\test\images\000313.png,\tan \angle O A B = \frac { O B } { O A } = \frac { 1 } { 3 },x = \frac { 1 } { 2 },16
+data\hme100k\test\images\000314.png,6 0 m = 6 0 0 0 c m,x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000315.png,"\overrightarrow { E D } = ( 0 . 4 , - 3 )",x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000316.png,S = 2 4 . 5 \sqrt { 5 },x = \frac { 1 } { 2 },7
+data\hme100k\test\images\000317.png,t _ { 1 } = \frac { V _ { 1 } } { a _ { 1 } },x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000318.png,2 0 0 0 c m ^ { 2 } = ( 1 2 0 ) d m ^ { 2 },x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000319.png,\angle B D E = 9 0 ^ { \circ },x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000320.png,( \frac { 2 2 + 1 8 } { 4 0 } ) \div 8 = 5,x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000321.png,\angle C = 1 2 0 ^ { \circ },x = \frac { 1 } { 2 },7
+data\hme100k\test\images\000322.png,2 1 0 \times \frac { 5 } { 7 } = 1 5 0 c m,x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000323.png,C E ^ { 2 } = E A \cdot E B = 2 k,x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000324.png,b \neq - 1 \therefore b + 1 \neq 0,x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000325.png,1 2 0 \div 2 5 = 4 . 8 ( d m ),x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000326.png,8 7 + ( 1 0 4 + 9 6 ) = 2 8 7 k m,x = \frac { 1 } { 2 },15
+data\hme100k\test\images\000327.png,\angle E O B = \angle 3 + \angle 4 + \angle 5 = 1 1 0 ^ { \circ },x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000328.png,2 \times 0 . 3 \times 0 . 1 5 = 0 . 0 9 m ^ { 3 } = 9 0 d m ^ { 3 },x = \frac { 1 } { 2 },24
+data\hme100k\test\images\000329.png,b ^ { 2 } - 4 a c = 8 + 2 0 = 2 8 > 0,x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000330.png,\angle M C F = 6 0 ^ { \circ },x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000331.png,\frac { x + 1 } { x ^ { 2 } } = 1,x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000332.png,\frac { 3 } { 1 4 } + \frac { 5 } { 1 4 } - \frac { 1 } { 1 4 } = \frac { 1 } { 2 },x = \frac { 1 } { 2 },26
+data\hme100k\test\images\000333.png,A E = \frac { 1 } { n } A O,x = \frac { 1 } { 2 },5
+data\hme100k\test\images\000334.png,\frac { 1 } { x + y } = n \frac { 1 } { x - y } = m,x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000335.png,S ( x - 3 y ) ( x - y ) = 0,x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000336.png,x = \frac { 9 9 } { 1 9 } 。,x = \frac { 1 } { 2 },5
+data\hme100k\test\images\000337.png,+ 3 x + 2 ( 3 - x ) + ( 3 + x ) ( - 2 ) = - x < 0,x = \frac { 1 } { 2 },23
+data\hme100k\test\images\000338.png,a c + 1 = 2 a + 2 c \geq 2 \sqrt { 4 a c },x = \frac { 1 } { 2 },15
+data\hme100k\test\images\000339.png,6 0 0 0 0 0 \times \frac { 1 } { 6 0 0 0 0 0 } = 1 0 c m,x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000340.png,5 \frac { 1 } { 2 } - 3 x = a + \frac { 1 } { 4 } x,x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000341.png,"x _ { 1 } = \sqrt { 2 } - 1 , x _ { 2 } = 1 - \sqrt { 2 }",x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000342.png,[ x + ( x + \frac { 1 } { 4 } ) ] \times 6 \div 2 = 2 4,x = \frac { 1 } { 2 },15
+data\hme100k\test\images\000343.png,\angle D B E = 3 0 ^ { \circ },x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000344.png,y _ { 1 } = \frac { \sqrt { b ^ { 2 } + 1 } } { b ^ { 2 } + 1 } . y _ { 2 } = - \frac { \sqrt { b ^ { 2 } + 1 } } { b ^ { 2 } + 1 },x = \frac { 1 } { 2 },50
+data\hme100k\test\images\000345.png,y _ { 2 } = - \frac { 5 } { 2 },x = \frac { 1 } { 2 },7
+data\hme100k\test\images\000346.png,\frac { \frac { 4 } { 5 } x - \frac { 1 } { 8 } } { \frac { 5 } { 8 } x } = \frac { y } { 5 x y - \frac { 5 } { 8 } x },x = \frac { 1 } { 2 },41
+data\hme100k\test\images\000347.png,\rho = \frac { m } { V },x = \frac { 1 } { 2 },3
+data\hme100k\test\images\000348.png,y = \frac { 1 7 } { 3 },x = \frac { 1 } { 2 },3
+data\hme100k\test\images\000349.png,m = 6 0 \times 0 . 1 = 6,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000350.png,\Delta = m ^ { 2 } - 1 6 = 0,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000351.png,1 6 0 x = 1 6 0 \times \frac { 4 } { 3 } = \frac { 6 4 0 } { 3 },x = \frac { 1 } { 2 },19
+data\hme100k\test\images\000352.png,5 0 + 5 x = 7 5 - 2 5 x,x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000353.png,5 0 0 - 2 2 2 < 2 5 7 + 2 2 5 < 9 0 6 - 3 4 5 < 2 7 8 + 6 2 8,x = \frac { 1 } { 2 },30
+data\hme100k\test\images\000354.png,S _ { \Delta B D C } = \frac { 1 } { 2 } B D \cdot C D,x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000355.png,f ( x ) \leq \vert 2 x - 6 \vert,x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000356.png,1 2 \times 1 2 = 1 4 4 ( c m ^ { 2 } ),x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000357.png,\Delta B D P \sqrt { 2 } + \sqrt { 1 0 },x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000358.png,y _ { 1 } = \frac { 3 } { 2 },x = \frac { 1 } { 2 },6
+data\hme100k\test\images\000359.png,0 . 8 5 \times 1 0 0 0 = 8 5 0 ( k g ),x = \frac { 1 } { 2 },16
+data\hme100k\test\images\000360.png,\angle N D E = 9 0 ^ { \circ },x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000361.png,5 \times \frac { 9 } { 5 } = 9 ( t ),x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000362.png,\frac { 1 } { x + 1 } + \frac { 2 } { x - 2 } = - \frac { 8 } { ( x + 2 ) ( x - 2 ) },x = \frac { 1 } { 2 },29
+data\hme100k\test\images\000363.png,A M = \sqrt { A B ^ { 2 } - B M ^ { 2 } } = 2 .,x = \frac { 1 } { 2 },16
+data\hme100k\test\images\000364.png,\sqrt { 2 5 - x ^ { 2 } } = x - 1,x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000365.png,\frac { 8 } { 9 } \times \frac { 3 } { 1 6 } = \frac { 1 } { 6 },x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000366.png,\therefore O B \bot A B,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000367.png,y _ { 1 } = \frac { 4 } { 3 },x = \frac { 1 } { 2 },7
+data\hme100k\test\images\000368.png,P Q = ( Q \cdot \sin C = ( 6 0 - 2 0 \sqrt { 3 } ),x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000369.png,\frac { 1 } { x - y } = b,x = \frac { 1 } { 2 },7
+data\hme100k\test\images\000370.png,a = \frac { 7 x } { 2 },x = \frac { 1 } { 2 },3
+data\hme100k\test\images\000371.png,A O = O C = O B = O D,x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000372.png,\frac { x + 4 } { 3 } - \frac { 3 x - 1 } { 2 } \geq 1,x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000373.png,\frac { x } { a } + \frac { x } { - a } = 1,x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000374.png,\Delta = ( - 1 ) ^ { 2 } - 4 ( a - 1 ) \leq 0,x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000375.png,F e _ { 2 } O _ { 3 } + 6 H C l = 2 F e C l _ { 3 } + 3 H _ { 2 } O,x = \frac { 1 } { 2 },28
+data\hme100k\test\images\000376.png,\frac { x } { 2 } + \frac { 2 y } { 5 } = \frac { 3 } { 2 },x = \frac { 1 } { 2 },16
+data\hme100k\test\images\000377.png,k _ { 2 } = \frac { 9 } { 8 },x = \frac { 1 } { 2 },7
+data\hme100k\test\images\000378.png,\frac { D H } { H C } = \frac { A H } { D H },x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000379.png,A > B > C B > A > C \cdot,x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000380.png,( \frac { 2 } { 3 } x + \frac { 1 } { 2 } ) = \frac { 3 } { 4 } x,x = \frac { 1 } { 2 },19
+data\hme100k\test\images\000381.png,\frac { m + 1 8 } { 1 4 } > 1,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000382.png,\frac { 2 } { 3 } = \frac { 1 } { 2 } x,x = \frac { 1 } { 2 },8
+data\hme100k\test\images\000383.png,y = - \frac { 1 5 } { 1 1 },x = \frac { 1 } { 2 },5
+data\hme100k\test\images\000384.png,"M ( a , - a ^ { 2 } + 2 a + 3 )",x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000385.png,C u S O _ { 4 } + F e ( O H ) _ { 2 } = F e S O _ { 4 } + C u ( O H ) _ { 2 } \downarrow,x = \frac { 1 } { 2 },34
+data\hme100k\test\images\000386.png,a < \frac { 7 } { 5 },x = \frac { 1 } { 2 },4
+data\hme100k\test\images\000387.png,3 0 \div 7 2 = \frac { 3 0 } { 7 2 } = \frac { 5 } { 1 2 },x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000388.png,P > \frac { 1 3 } { 4 },x = \frac { 1 } { 2 },4
+data\hme100k\test\images\000389.png,"\angle B D E = \angle E D O ^ { , } \angle D O E = \angle D E B = 7 5 ^ { \circ }",x = \frac { 1 } { 2 },24
+data\hme100k\test\images\000390.png,5 1 2 \div 6 3 = 8 \dots 8,x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000391.png,\frac { A H } { 2 } = \frac { 4 } { 5 },x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000392.png,1 \div ( \frac { 1 } { a } + \frac { 1 } { b } ) = \frac { a b } { a + b } h,x = \frac { 1 } { 2 },25
+data\hme100k\test\images\000393.png,\frac { x } { x - 7 } + \frac { 1 } { x - 7 } = 2,x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000394.png,\frac { 1 } { 3 } : \frac { 1 } { 2 } = \frac { 1 } { 6 } : \frac { 1 } { 4 },x = \frac { 1 } { 2 },24
+data\hme100k\test\images\000395.png,3 . 1 4 \times 0 . 2 ^ { 2 } \times 4 = 0 . 5 0 2 4 ( m ^ { 2 } ),x = \frac { 1 } { 2 },23
+data\hme100k\test\images\000396.png,\sqrt { 3 x } > \sqrt { 5 } x - \sqrt { 5 },x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000397.png,\angle D C A + \angle E C F = 1 8 0 ^ { \circ } .,x = \frac { 1 } { 2 },15
+data\hme100k\test\images\000398.png,4 x ^ { 2 } + ( 4 n - 4 ) x + n ^ { 2 } = 0,x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000399.png,< 2 > . \frac { 7 } { 1 6 } \textcircled { < } \frac { 1 1 } { 1 6 },x = \frac { 1 } { 2 },19
+data\hme100k\test\images\000400.png,\angle O E D = 7 5 ^ { \circ } - 4 5 ^ { \circ } = 3 0 ^ { \circ },x = \frac { 1 } { 2 },20
+data\hme100k\test\images\000401.png,O B = B D = C D = O C,x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000402.png,2 [ \frac { 4 } { 3 } x - ( \frac { 2 } { 3 } x - \frac { 1 } { 2 } ) ],x = \frac { 1 } { 2 },22
+data\hme100k\test\images\000403.png,( 1 2 + 3 y ) ^ { 2 } - 5 y ( 1 2 + 3 y ) + 6 y ^ { 2 } = a,x = \frac { 1 } { 2 },25
+data\hme100k\test\images\000404.png,a = - \frac { 1 } { 2 },x = \frac { 1 } { 2 },2
+data\hme100k\test\images\000405.png,V = \frac { m } { \rho } = \frac { 9 k g } { 0 . 9 \times 1 0 ^ { 3 } k g / m ^ { 3 } } = 1 0 ^ { - 2 } m ^ { 3 },x = \frac { 1 } { 2 },41
+data\hme100k\test\images\000406.png,A B = 2 a = \sqrt { 2 },x = \frac { 1 } { 2 },6
+data\hme100k\test\images\000407.png,W > 0,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000408.png,\sim \Delta E A C \sim \Delta E C B,x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000409.png,x _ { 2 } = - 2 - \sqrt { 1 0 },x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000410.png,y = 3 x - 5 .,x = \frac { 1 } { 2 },8
+data\hme100k\test\images\000411.png,x _ { 2 } = \frac { - b + 6 } { 2 },x = \frac { 1 } { 2 },8
+data\hme100k\test\images\000412.png,\frac { 4 ( a - 2 ) } { a ( a - 2 ) } > 0,x = \frac { 1 } { 2 },15
+data\hme100k\test\images\000413.png,C O _ { 2 } + C a ( O H ) _ { 2 } = C a C O _ { 3 } \downarrow + H _ { 2 } O,x = \frac { 1 } { 2 },28
+data\hme100k\test\images\000414.png,A B ^ { 2 } - B E ^ { 2 } = A D ^ { 2 } - E O ^ { 2 },x = \frac { 1 } { 2 },21
+data\hme100k\test\images\000415.png,( 3 ) ( ( 3 k - 7 ) = 7,x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000416.png,1 \geq - \frac { 1 } { 2 } x \geq - \frac { 1 } { 2 },x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000417.png,\angle A O C + \angle B O D = \frac { 1 } { 2 } \angle B O D + \angle B O D = 1 0 8 ^ { \circ },x = \frac { 1 } { 2 },26
+data\hme100k\test\images\000418.png,y _ { 1 } = - 1 y _ { 2 } = - 2 1,x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000419.png,3 1 . 4 \times 3 1 . 4 = 9 8 5 . 9 6 c m ^ { 2 },x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000420.png,1 \div 2 0 = \frac { 2 0 } { 1 },x = \frac { 1 } { 2 },7
+data\hme100k\test\images\000421.png,\frac { a ^ { 2 } } { 4 5 a ^ { 2 } } + \frac { 4 a ^ { 2 } } { 4 5 b ^ { 2 } } = 1,x = \frac { 1 } { 2 },32
+data\hme100k\test\images\000422.png,S : \pi \times ( \frac { 3 a } { 2 } ) ^ { 2 } = \frac { 9 \pi a ^ { 2 } } { 4 },x = \frac { 1 } { 2 },26
+data\hme100k\test\images\000423.png,\vert g \vert a _ { n + 1 } \vert - \vert g \vert a _ { n } \vert = \vert g \frac { \vert a _ { n + 1 } \vert } { \vert a _ { n } \vert . },x = \frac { 1 } { 2 },39
+data\hme100k\test\images\000424.png,3 0 \div 3 6 = \frac { 3 6 } { 3 0 } = \frac { 6 } { 5 },x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000425.png,x _ { 2 } = \frac { 1 } { 2 },x = \frac { 1 } { 2 },4
+data\hme100k\test\images\000426.png,3 6 \div 1 2 = 3 ( c m ),x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000427.png,0 < \frac { 3 } { 2 },x = \frac { 1 } { 2 },3
+data\hme100k\test\images\000428.png,P = \frac { F } { S } = \frac { 1 2 0 0 0 N } { 0 . 1 2 m ^ { 2 } } = 1 \times 1 0 ^ { 5 } P a,x = \frac { 1 } { 2 },33
+data\hme100k\test\images\000429.png,\frac { 1 } { 3 0 } = \frac { 1 } { 3 0 },x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000430.png,"x _ { 1 } = \frac { \sqrt { 6 } } { 2 } , x _ { 2 } = - \frac { \sqrt { 6 } } { 2 }",x = \frac { 1 } { 2 },26
+data\hme100k\test\images\000431.png,( 3 ) S = 1 4 \times 0 . 3 m ^ { 2 } = 4 . 2 m ^ { 2 },x = \frac { 1 } { 2 },19
+data\hme100k\test\images\000432.png,\Delta B D C \sim \Delta A E C,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000433.png,- \sqrt { 3 } x + 4 \sqrt { 3 } = ( \sqrt { 3 } x,x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000434.png,6 a b + 2 \times \frac { 3 \sqrt { 3 } } { 2 } \times 6 ^ { 2 } \div 6 a b + 3 \sqrt { 3 } b ^ { 2 },x = \frac { 1 } { 2 },32
+data\hme100k\test\images\000435.png,P = \rho g h = 1 0 \times 1 0 ^ { 3 } k g / m ^ { 3 } \times 1 0 N / c g,x = \frac { 1 } { 2 },25
+data\hme100k\test\images\000436.png,( x ^ { 2 } + \frac { 1 } { 3 } ) ^ { 2 } = 0,x = \frac { 1 } { 2 },13
+data\hme100k\test\images\000437.png,5 : 4 = 2 5 : 2,x = \frac { 1 } { 2 },8
+data\hme100k\test\images\000438.png,3 . 1 4 \times 1 ^ { 2 } \times 6 \times \frac { 1 } { 3 } = 6 . 2 8,x = \frac { 1 } { 2 },19
+data\hme100k\test\images\000439.png,A P = \sqrt { ( 0 + 1 ) ^ { 2 } + ( 1 + 1 ) ^ { 2 } },x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000440.png,\frac { A D } { B C } = \frac { D E } { B E } = \frac { 1 6 } { 2 5 },x = \frac { 1 } { 2 },21
+data\hme100k\test\images\000441.png,3 2 x - 1 1 2 \cdot = 1 . 4 - 2 6 x + x ^ { 2 } .,x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000442.png,b = \frac { 3 } { 2 },x = \frac { 1 } { 2 },2
+data\hme100k\test\images\000443.png,\frac { x } { a + 2 } + \frac { y } { b - 1 } = 1,x = \frac { 1 } { 2 },15
+data\hme100k\test\images\000444.png,\angle B = \angle E C D \angle E C D = \angle O C B,x = \frac { 1 } { 2 },15
+data\hme100k\test\images\000445.png,D A = \frac { 8 } { 3 } k,x = \frac { 1 } { 2 },5
+data\hme100k\test\images\000446.png,6 4 x - 8 0 x < - 2 0 0 0,x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000447.png,"y _ { 1 } = 7 , y _ { 2 } = 5",x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000448.png,A M g ( O H ) _ { 2 } + 2 H C,x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000449.png,\sin \angle B A C = \frac { B C } { A B },x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000450.png,+ 2 H C l = C a C l _ { 2 } + H _ { 2 } O + C O _ { 2 } \uparrow,x = \frac { 1 } { 2 },23
+data\hme100k\test\images\000451.png,"B ( - \frac { 1 } { 2 } , - 4 )",x = \frac { 1 } { 2 },7
+data\hme100k\test\images\000452.png,\frac { 3 } { 7 } \times 2 = \frac { 6 } { 7 },x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000453.png,"\angle D O B = \angle D B \dot { E } + \angle A E D = 7 5 ^ { \circ } ,",x = \frac { 1 } { 2 },20
+data\hme100k\test\images\000454.png,\frac { 2 } { x + y } + \frac { 1 } { x - y } = 1,x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000455.png,. \frac { 3 } { 2 } y - \frac { 1 } { 3 } y = b - 2 \frac { 1 } { 2 },x = \frac { 1 } { 2 },21
+data\hme100k\test\images\000456.png,I = \frac { Q } { t } = \frac { 3 c } { 1 0 s } = 0 . 3 A,x = \frac { 1 } { 2 },19
+data\hme100k\test\images\000457.png,r _ { c } = C H = 6,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000458.png,y = \frac { 1 } { 2 },x = \frac { 1 } { 2 },1
+data\hme100k\test\images\000459.png,a - k ^ { 2 } - 1 .,x = \frac { 1 } { 2 },8
+data\hme100k\test\images\000460.png,C u O + H _ { 2 } S O _ { 4 } = C u S O _ { 4 } + H _ { 2 } O,x = \frac { 1 } { 2 },25
+data\hme100k\test\images\000461.png,( 2 5 . 1 2 \div 3 . 1 4 \div 2 ) ^ { 2 } \times 3 . 1 4 \times 1 . 8 \times 1 . 7 \div 3 . 4 = 4 5 . 2 1 6 x,x = \frac { 1 } { 2 },39
+data\hme100k\test\images\000462.png,C u S O _ { 4 } + F e = F e S O _ { 4 } + C u,x = \frac { 1 } { 2 },19
+data\hme100k\test\images\000463.png,\angle D F B + \angle F B D = 9 0 ^ { \circ },x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000464.png,\vert m \vert - 2 = 1,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000465.png,B M ^ { 2 } + M O ^ { 2 } = B D ^ { 2 },x = \frac { 1 } { 2 },15
+data\hme100k\test\images\000466.png,3 5 0 \div 2 0 0 0 0 \times 1 0 0 \% = 1 7 . 5 \%,x = \frac { 1 } { 2 },19
+data\hme100k\test\images\000467.png,( - 2 \frac { 1 } { 7 } ) \times ( - 1 . 2 ) \div ( - 1 \frac { 2 } { 5 } ),x = \frac { 1 } { 2 },23
+data\hme100k\test\images\000468.png,0 . 7 \approx 1 . 0,x = \frac { 1 } { 2 },8
+data\hme100k\test\images\000469.png,y = \frac { 1 } { 2 } x ^ { 2 } + 4 x - 5,x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000470.png,a b + \frac { \sqrt { 3 } } { 4 } ( a ^ { 2 } + b ^ { 2 } ) x,x = \frac { 1 } { 2 },21
+data\hme100k\test\images\000471.png,\frac { 6 } { 2 0 } = \frac { 6 \div 2 } { 2 0 \div 2 } = \frac { 3 } { 1 0 },x = \frac { 1 } { 2 },23
+data\hme100k\test\images\000472.png,y = \frac { 1 } { 4 x - 8 },x = \frac { 1 } { 2 },5
+data\hme100k\test\images\000473.png,\frac { 8 1 } { 8 1 + 1 7 5 } = ( \frac { 3 } { 4 } ) ^ { 4 },x = \frac { 1 } { 2 },21
+data\hme100k\test\images\000474.png,( x + \frac { b } { 2 a } ) ^ { 2 } = \frac { b ^ { 2 } - 4 a c } { 4 a },x = \frac { 1 } { 2 },26
+data\hme100k\test\images\000475.png,y = \frac { 5 } { 3 },x = \frac { 1 } { 2 },3
+data\hme100k\test\images\000476.png,1 3 g = 1 3 \div 1 0 0 0 0 = \frac { 1 3 } { 1 0 0 0 } k g,x = \frac { 1 } { 2 },19
+data\hme100k\test\images\000477.png,3 0 0 + 7 5 x = 3 0 0 + 7 5 \times 6 = 7 5 0,x = \frac { 1 } { 2 },18
+data\hme100k\test\images\000478.png,x + \frac { n ( n + 1 ) } { x } = 2 n + 1,x = \frac { 1 } { 2 },12
+data\hme100k\test\images\000479.png,8 0 x = 2 . 5,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000480.png,\frac { 3 } { 2 } y - \frac { 1 } { 3 } y = 6 - 2 . 5,x = \frac { 1 } { 2 },17
+data\hme100k\test\images\000481.png,\frac { a } { 2 c } = \frac { a ^ { 2 } + c ^ { 2 } - b ^ { 2 } } { 2 a c },x = \frac { 1 } { 2 },27
+data\hme100k\test\images\000482.png,f ( x ) = \vert 2 x + m - 1 \vert + \vert 2 x - 3 \vert,x = \frac { 1 } { 2 },16
+data\hme100k\test\images\000483.png,> 1 8 3 0 > 1 8 0 3 > 1 3 8 0 > 1 3 0 8 > 1 0 8 3 > 1 0 3 8,x = \frac { 1 } { 2 },29
+data\hme100k\test\images\000484.png,f ( x ) = x ^ { 3 } - 3 x ^ { 2 } + 1 2 x,x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000485.png,c ^ { 4 } - a ^ { 2 } c ^ { 2 } = a ^ { 2 } c ^ { 2 },x = \frac { 1 } { 2 },21
+data\hme100k\test\images\000486.png,x + 2 y = 1,x = \frac { 1 } { 2 },8
+data\hme100k\test\images\000487.png,\frac { 7 } { 8 } - \frac { 4 } { 5 } + \frac { 1 } { 2 } = \frac { 3 5 } { 4 0 } - \frac { 3 2 } { 4 0 } + \frac { 2 0 } { 4 0 } = \frac { 2 3 } { 4 0 } ( t ),x = \frac { 1 } { 2 },59
+data\hme100k\test\images\000488.png,\Delta P _ { A } = \frac { \Delta G _ { n } } { S _ { A } - \Delta _ { 1 } },x = \frac { 1 } { 2 },23
+data\hme100k\test\images\000489.png,x = \frac { 1 } { 2 },x = \frac { 1 } { 2 },0
+data\hme100k\test\images\000490.png,- \frac { b } { 2 a } = + \frac { b } { + 2 } = 2,x = \frac { 1 } { 2 },14
+data\hme100k\test\images\000491.png,\frac { 1 } { 2 } : \frac { 2 } { 3 } = \frac { 3 } { 4 } : x,x = \frac { 1 } { 2 },19
+data\hme100k\test\images\000492.png,\sqrt { 3 a } \div \sqrt { 6 a b },x = \frac { 1 } { 2 },10
+data\hme100k\test\images\000493.png,\frac { 1 } { 3 } \times 3 . 1 4 \times ( 2 \div 2 ) ^ { 2 } \times 0 . 6 = 0 . 6 2 8 ( m ^ { 2 } ),x = \frac { 1 } { 2 },33
+data\hme100k\test\images\000494.png,( x - y = 0,x = \frac { 1 } { 2 },9
+data\hme100k\test\images\000495.png,1 0 c 1 + \frac { 1 5 } { 2 } a \% > - 1,x = \frac { 1 } { 2 },11
+data\hme100k\test\images\000496.png,\frac { y _ { 1 } + \frac { 1 } { 2 } } { x _ { 1 } - t } = x _ { 1 },x = \frac { 1 } { 2 },24
+data\hme100k\test\images\000497.png,D E = \sqrt { C E ^ { 2 } - A D ^ { 2 } } = 6,x = \frac { 1 } { 2 },15
+data\hme100k\test\images\000498.png,y ^ { 2 } = \frac { 4 } { 7 },x = \frac { 1 } { 2 },7
+data\hme100k\test\images\000499.png,"2 ^ { 2 } x \in ( \frac { 3 \pi } { 2 } , 2 \pi )",x = \frac { 1 } { 2 },13
