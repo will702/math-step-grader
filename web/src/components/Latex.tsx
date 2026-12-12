@@ -12,6 +12,6 @@ export default function Latex({ tex, className }: { tex: string; className?: str
       return "";
     }
   }, [tex]);
-  if (!html) return <span className="text-slate-500 italic">(kosong)</span>;
+  if (!html) return <span className="text-muted italic">(kosong)</span>;
   return <span className={className} dangerouslySetInnerHTML={{ __html: html }} />;
 }
