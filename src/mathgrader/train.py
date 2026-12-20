@@ -203,11 +203,19 @@ def main(argv: list[str] | None = None) -> Path:
     log.info("model=%s params=%.2fM train=%d val=%d", cfg["model"]["type"], n_params / 1e6,
              len(train_ds), len(val_ds))
 
-    decay = [p for n, p in model.named_parameters() if p.ndim >= 2]
-    no_decay = [p for n, p in model.named_parameters() if p.ndim < 2]
+    # The pretrained backbone gets a smaller lr (encoder_lr_mult): at the full lr its features
+    # collapsed to a constant (identical output for every image), so the decoder never saw the image.
+    base_lr = float(ocfg.get("lr", 3e-4))
+    enc_mult = float(ocfg.get("encoder_lr_mult", 0.1))
+    wd = float(ocfg.get("weight_decay", 0.01))
+    groups: dict[tuple[bool, bool], list] = {}
+    for n, p in model.named_parameters():
+        key = (n.startswith("encoder.backbone."), p.ndim >= 2)
+        groups.setdefault(key, []).append(p)
     opt = torch.optim.AdamW(
-        [{"params": decay, "weight_decay": float(ocfg.get("weight_decay", 0.01))},
-         {"params": no_decay, "weight_decay": 0.0}], lr=float(ocfg.get("lr", 3e-4)))
+        [{"params": ps, "weight_decay": wd if dec else 0.0,
+          "lr": base_lr * (enc_mult if bb else 1.0)} for (bb, dec), ps in groups.items()],
+        lr=base_lr)
     epochs = int(tcfg.get("epochs", 10))
     total = epochs * len(train_dl)
     sched = torch.optim.lr_scheduler.LambdaLR(

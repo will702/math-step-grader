@@ -40,6 +40,11 @@ class TransformerDecoderLM(nn.Module):
         self.out = nn.Linear(d_model, vocab_size, bias=False)
         if tie_embeddings:
             self.out.weight = self.embed.weight
+        # nn.Embedding starts at N(0, 1); with tied output weights the logits get std ~sqrt(d_model)
+        # (loss in the hundreds at step 0). Use std d_model**-0.5 as in "Attention Is All You Need".
+        nn.init.normal_(self.embed.weight, mean=0.0, std=d_model ** -0.5)
+        with torch.no_grad():
+            self.embed.weight[PAD].zero_()
 
     def forward(self, tokens: torch.Tensor, memory: torch.Tensor) -> torch.Tensor:
         t = tokens.size(1)

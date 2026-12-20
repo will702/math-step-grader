@@ -1,0 +1,71 @@
+name: e1_full2
+seed: 0
+data:
+  train:
+  - data/hme100k/train/labels.jsonl
+  - data/crohme/train/labels.jsonl
+  - data/synth/lines/train/labels.jsonl
+  val:
+  - data/hme100k/val/labels.jsonl
+  - data/crohme/val/labels.jsonl
+  - data/synth/lines/val/labels.jsonl
+  test:
+  - data/hme100k/test/labels.jsonl
+  - data/crohme/test/labels.jsonl
+  - data/synth/lines/test/labels.jsonl
+  vocab: null
+  min_freq: 1
+  max_samples: null
+model:
+  type: im2latex
+  encoder:
+    name: convnext_tiny
+    pretrained: true
+    img_size: 224
+    drop_path: 0.1
+  decoder:
+    d_model: 256
+    layers: 3
+    heads: 8
+    ff: 1024
+    dropout: 0.1
+    max_len: 200
+    tie_embeddings: true
+  crnn:
+    img_height: 64
+    max_width: 768
+    channels:
+    - 64
+    - 128
+    - 256
+    - 256
+    - 512
+    - 512
+    hidden: 256
+    layers: 2
+    dropout: 0.1
+optim:
+  lr: 0.0003
+  weight_decay: 0.01
+  warmup_steps: 500
+training:
+  epochs: 10
+  batch_size: 32
+  grad_clip: 1.0
+  amp: true
+  label_smoothing: 0.1
+  num_workers: 0
+  eval_every: 1
+  val_beam: 1
+preprocess:
+  adaptive_threshold: true
+  deskew: true
+augment:
+  elastic: true
+  lighting: true
+  blur: true
+  jpeg: true
+  perspective: true
+  rotate: true
+output:
+  dir: runs
